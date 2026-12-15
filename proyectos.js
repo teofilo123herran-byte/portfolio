@@ -13,9 +13,9 @@ window.PROYECTOS = [
     portada: "recreo-portada.jpg",
     datos: [["501", "alumnos en doble turno"], ["24", "maestras"], ["0", "personas a cargo del mantenimiento"]],
     texto: [
-      ["El punto de partida", "La contraparte fue la Escuela N.º 309, en Santa Catalina (Montevideo): 501 alumnos en doble turno, 24 maestras y nadie a cargo del mantenimiento. En el relevamiento con los chicos encontramos juegos rotos que pueden lastimar, patios enteros sin uso y chicos que no saben qué hacer en el recreo."],
-      ["La idea", "El desafío no era crear algo nuevo, sino recuperar lo que ya existe y sostenerlo en el tiempo. Por eso no propusimos una obra: diseñamos un camino para que la escuela recupere un espacio a la vez con la gente que ya tiene cerca, como las maestras que conocen a cada chico, las familias que saben de algún oficio y los vecinos y organizaciones del barrio."],
-      ["Qué se entrega", "Una libreta impresa con siete pasos (elegir el espacio, escuchar a los chicos, elegir qué se arregla, ver qué hace falta, sumar ayuda, hacer la jornada, estrenar y cuidar), una red de contactos y una cuenta de Gmail con todos los materiales para reimprimir. Cuando un espacio queda recuperado, el recorrido vuelve a empezar con el siguiente."]
+      ["Por qué", "La Escuela N.º 309 de Santa Catalina tiene 501 alumnos en doble turno, 24 maestras y nadie que se ocupe del mantenimiento. Cuando relevamos el recreo con los chicos aparecieron juegos rotos que pueden lastimar, patios enteros que nadie usa y chicos que no saben qué hacer en ese rato."],
+      ["El camino", "El desafío no era crear algo nuevo sino recuperar lo que ya existe y sostenerlo en el tiempo, porque sin alguien que lo cuide cualquier juego nuevo termina igual. Por eso, en vez de una obra, diseñamos un método para que la propia escuela recupere un espacio a la vez, apoyándose en quienes ya tiene cerca: maestras que conocen a cada chico, familias con algún oficio, vecinos y organizaciones del barrio."],
+      ["Adónde llegamos", "Una libreta impresa con siete pasos, desde escuchar a los chicos hasta estrenar y cuidar el espacio, una red de contactos y una cuenta de Gmail con todo listo para reimprimir. Cuando un patio queda recuperado, el recorrido vuelve a empezar con el siguiente: la escuela no depende de nosotros para seguir."]
     ],
     galeria: [
       ["recreo-escuela.jpg", "La escuela y sus espacios de juego."],
@@ -40,9 +40,9 @@ window.PROYECTOS = [
     portada: "enroque-portada.jpg",
     datos: [["10,5 %", "de los encuestados conocía y usaba el deck"], ["2,08 m", "de largo, para tres personas"], ["90°", "tope de la bisagra del tablero"]],
     texto: [
-      ["El problema", "La premisa «Convivir» pedía un dispositivo sin anclajes permanentes que invitara a usar los espacios públicos de la Udelar. Elegimos el deck exterior de la cantina de la Facultad de Ingeniería: amplio, frente a la rambla y casi vacío. En la encuesta que hicimos, solo el 10,5 % lo conocía y lo usaba."],
-      ["La propuesta", "Un banco de tres cuerpos con un respaldo central de acrílico que tiene el tablero grabado. Ese respaldo baja con una bisagra hasta un tope a 90° y arma una mesa de juego entre dos personas. Con el respaldo arriba, el banco es para tres."],
-      ["Resolución", "Estructura de caño de acero de 30 × 30 y 50 × 30 mm, asientos y respaldos de eucalipto clear de 20 mm y respaldo central de acrílico de 20 mm. Las medidas salen de simuladores y percentiles de la población uruguaya: asiento a 45 cm, profundidad de 38 cm y apoyabrazos de 18 cm. También resolvimos puntos críticos, como el espacio entre respaldos, para que no se atrapen los dedos. La carpeta incluye proveedores, costos, marca y láminas técnicas con despiece."]
+      ["Por qué", "La premisa «Convivir» pedía algo sin anclajes fijos que invitara a usar los espacios públicos de la Udelar. Elegimos el deck de la cantina de Ingeniería, grande, frente a la rambla y casi siempre vacío. En la encuesta, solo el 10,5 % lo conocía y lo usaba: el lugar estaba, faltaba un motivo para quedarse."],
+      ["El camino", "El motivo fue el juego. Un banco de tres cuerpos cuyo respaldo central, de acrílico con el tablero grabado, baja con una bisagra hasta un tope a 90° y queda como mesa de ajedrez entre dos personas. Con el respaldo arriba, vuelve a ser un banco para tres. Las medidas salen de simuladores y percentiles de la población uruguaya: asiento a 45 cm, 38 cm de profundidad, apoyabrazos de 18 cm."],
+      ["Adónde llegamos", "Un producto resuelto para fabricarse: caño de acero de 30 × 30 y 50 × 30 mm, eucalipto clear de 20 mm y acrílico de 20 mm, con detalles como la separación entre respaldos para que nadie se atrape los dedos. La carpeta cierra con proveedores, costos, marca y láminas técnicas con despiece."]
     ],
     galeria: [
       ["enroque-ficha.jpg", "Ficha de producto."],
@@ -63,8 +63,9 @@ window.PROYECTOS = [
     portada: "mesa-portada.jpg",
     datos: [["60 × 30 × 30", "cm"], ["Pino y cedro", "laterales y superficies de apoyo"], ["Tarugos", "y encolado en las uniones"]],
     texto: [
-      ["Para qué", "Apoyar una taza, un libro o el celular sin levantarse ni estirarse. La base se desliza por debajo del sillón y la tapa queda sobre la zona de alcance de quien está sentado."],
-      ["Cómo se hizo", "La curva se resolvió con kerfing: cortes parciales que permiten doblar la madera. Antes de cortar hicimos una maqueta 1:1 en cartón para ajustar los ángulos, ganar estabilidad y calcular la separación de los cortes. Los laterales son de pino, las superficies de apoyo de cedro y las uniones van con tarugos y encolado. La construimos en el taller de la facultad."]
+      ["Por qué", "Cuando estás en el sillón, la mesa ratona siempre queda lejos. Queríamos un lugar para la taza, el libro o el celular sin tener que estirarse ni levantarse."],
+      ["El camino", "La respuesta fue una mesa que se mete abajo del sillón: la base se desliza por debajo y la tapa queda justo en la zona de alcance. Para lograr la curva usamos kerfing, cortes parciales que dejan doblar la madera. Antes de tocar la sierra armamos una maqueta 1:1 en cartón para ajustar ángulos, ganar estabilidad y calcular cada cuánto cortar."],
+      ["Adónde llegamos", "Una mesa de 60 × 30 × 30 cm construida en el taller de la facultad, con laterales de pino, superficies de apoyo de cedro y uniones con tarugos y encolado. De este proyecto salió después la calculadora de kerf."]
     ],
     galeria: [
       ["mesa-bocetos.jpg", "Primeros bocetos e inspiración."],
@@ -85,10 +86,9 @@ window.PROYECTOS = [
     portada: "ceramica-portada.jpg",
     datos: [["200 ml", "capacidad del vaso"], ["1040 °C", "temperatura de horneado"], ["7 mm", "de espesor de pared"]],
     texto: [
-      ["La forma", "La referencia fue la arquitectura de la facultad, en especial el estanque. Después de varios bocetos llegamos a una familia en la que los platos se apilan y el vaso encaja en ellos."],
-      ["Del modelo al molde", "Modelamos la matriz en Fusion 360, la imprimimos en ABS y con ella hicimos los moldes de yeso. Colamos dos piezas de cada una, con paredes de 7 mm, y las horneamos a 1040 °C, subiendo 2,5 °C por minuto."],
-      ["El esmalte", "Armamos un triaxial con Rubí, blanco mate y blanco brillante con 3 % de óxido de hierro para elegir la terminación. El exterior se esmaltó por soplado y el interior por vertido."],
-      ["Resultado", "En la entrega comprobamos que el vaso contiene 200 ml y que los platos se apilan bien."]
+      ["Por qué", "El encargo era una vajilla para la cantina de la FADU. Quisimos que la forma hablara del lugar, así que tomamos como referencia la arquitectura de la facultad y en especial el estanque."],
+      ["El camino", "De los bocetos salió una familia que se apila: los platos encajan entre sí y el vaso se apoya en ellos. Modelamos la matriz en Fusion 360, la imprimimos en ABS y con ella hicimos los moldes de yeso. Colamos dos piezas de cada una con paredes de 7 mm y las horneamos a 1040 °C, subiendo 2,5 °C por minuto. Para la terminación armamos un triaxial con Rubí, blanco mate y blanco brillante con 3 % de óxido de hierro."],
+      ["Adónde llegamos", "Piezas esmaltadas por soplado afuera y por vertido adentro. En la entrega comprobamos lo que importaba: el vaso contiene 200 ml y los platos se apilan bien."]
     ],
     galeria: [
       ["ceramica-bocetos.jpg", "Bocetos, referencia del estanque y modelo 3D."],
@@ -110,9 +110,9 @@ window.PROYECTOS = [
     portada: "vidrio-portada.jpg",
     datos: [["800 °C", "fusión total, 15 minutos"], ["4 mm", "vidrio plano de base"], ["VB", "la botella compatible con el vidrio plano"]],
     texto: [
-      ["El encargo", "El estudio uruguayo Cuchara Food Design necesitaba una serie de bandejas de vidrio para que las mozas sirvan en sus eventos: prácticas de manipular, replicables y que funcionen solas o en conjunto."],
-      ["Proceso con el cliente", "Cada prueba la discutimos con el estudio. Bajamos el vidrio de base de 6 a 4 mm por el peso, sacamos los huecos para bocados y descartamos una espiral inspirada en la vía láctea. La forma final es orgánica y toma como referencia los humedales de Uruguay."],
-      ["Material", "Usamos molienda de botellas verdes de vino y de vidrio plano, con fusión total a 800 °C durante 15 minutos. A partir de la investigación de compatibilidades del laboratorio probamos botellas de dos fábricas: la molienda VB fue compatible con el vidrio plano y la VA presentó quiebres."]
+      ["Por qué", "Cuchara Food Design, un estudio uruguayo de diseño gastronómico, necesitaba bandejas para que las mozas sirvan en sus eventos. Tenían que ser fáciles de manejar, repetibles y funcionar solas o en conjunto."],
+      ["El camino", "Trabajamos con el estudio prueba por prueba. El vidrio de base pasó de 6 a 4 mm porque pesaba demasiado, los huecos para bocados se fueron y una espiral inspirada en la vía láctea quedó por el camino. La forma final es orgánica y toma de referencia los humedales de Uruguay. En material, probamos molienda de botellas de vino de dos fábricas: la VB fue compatible con el vidrio plano y la VA se quebró."],
+      ["Adónde llegamos", "Bandejas de vidrio fusionado hechas con botellas verdes recicladas y vidrio plano, con fusión total a 800 °C durante 15 minutos, discutidas y aprobadas con un cliente real."]
     ],
     galeria: [
       ["vidrio-pruebas.jpg", "Primeras pruebas de molienda, color y forma."],
@@ -133,9 +133,9 @@ window.PROYECTOS = [
     portada: "rosedal-portada.jpg",
     datos: [["12", "bicicletas en dos bicicleteros"], ["100 m", "entre cada hito"], ["Km 0", "en la Cafetería Rosedal"]],
     texto: [
-      ["Diagnóstico", "Con observaciones, recorridos y entrevistas en el Parque Prado vimos dos cosas: la Cafetería Rosedal pasaba desapercibida y no había infraestructura para ciclistas."],
-      ["La propuesta", "Un bicicletero junto a la cafetería, de dos módulos para seis bicicletas cada uno, con estructura de acero, paneles de chapa calada a láser con la rosa del logo, uniones soldadas y pintura electrostática verde. Y una red de tocones cada 100 metros que toma la cafetería como Km 0 de los recorridos que corredores y ciclistas ya hacen en el parque."],
-      ["Resultado", "La cafetería deja de ser solo un destino y pasa a ser una referencia en el territorio, sin recurrir a la señalización tradicional."]
+      ["Por qué", "Recorriendo el Parque Prado, observando y hablando con la gente, vimos dos cosas: la Cafetería Rosedal pasaba desapercibida y los ciclistas no tenían dónde dejar la bici."],
+      ["El camino", "Juntamos los dos problemas. Junto a la cafetería, un bicicletero de dos módulos para seis bicicletas cada uno, con estructura de acero, chapa calada a láser con la rosa del logo, uniones soldadas y pintura electrostática verde. Y por el parque, tocones cada 100 metros que marcan las distancias tomando la cafetería como Km 0 de los recorridos que corredores y ciclistas ya hacen."],
+      ["Adónde llegamos", "La cafetería deja de ser solo un destino y se vuelve punto de referencia del parque, sin recurrir a la señalización de siempre."]
     ],
     galeria: [
       ["rosedal-bicicletero.jpg", "Bicicletero: materiales, construcción y vistas."],
@@ -156,9 +156,9 @@ window.PROYECTOS = [
     tags: ["Diseño de futuros", "Sistema producto-servicio", "Movilidad"],
     portada: "mueve-1.jpg",
     texto: [
-      ["El escenario", "Montevideo en 2060: transporte cien por ciento eléctrico, pero con aislamiento social y sedentarismo. La pregunta fue cómo hacer de la movilidad sostenible una oportunidad de actividad física cotidiana."],
-      ["La propuesta", "Un programa estatal que entrega una bicicleta híbrida con sensores de potencia. Los kilómetros recorridos se convierten en eco-puntos que se canjean, desde una app, en servicios adheridos."],
-      ["Qué diseñamos", "El recorrido del usuario, el mapa de actores y el marco regulador: requisitos de acceso, control por GPS, límite mensual de kilómetros y sanciones por mal uso. También las situaciones de uso y de no uso."]
+      ["Por qué", "El ejercicio pedía imaginar un futuro. El nuestro: Montevideo en 2060, con transporte cien por ciento eléctrico pero gente aislada y sedentaria. La pregunta fue si la movilidad sostenible podía ser también una excusa para moverse."],
+      ["El camino", "Pensamos un programa estatal que entrega bicicletas híbridas con sensores de potencia. Cada kilómetro suma eco-puntos que se canjean desde una app en servicios adheridos."],
+      ["Adónde llegamos", "El sistema completo: recorrido del usuario, mapa de actores y un marco regulador con requisitos de acceso, control por GPS, límite mensual de kilómetros y sanciones por mal uso, más las situaciones de uso y de no uso."]
     ],
     galeria: [
       ["mueve-2.jpg", "Qué, por qué y para qué, y la alternativa."],
@@ -178,8 +178,9 @@ window.PROYECTOS = [
     portada: "lumina-portada.jpg",
     datos: [["150 × 59 × 42", "mm"], ["4 LED", "y botón con relieve"], ["1300 mAh", "batería Li-Po con carga USB-C"]],
     texto: [
-      ["Alternativas", "Comparamos dos maneras de iluminar: el terreno general, desde arriba del cuerpo (linterna de cabeza o de pecho), o el camino y sus obstáculos, desde abajo (linterna de calzado o de bastón). Elegimos el bastón."],
-      ["El producto", "Una carcasa de ABS de 150 × 59 × 42 mm que se coloca a presión sobre el bastón y queda firme gracias a suplementos de goma en el encastre. Tiene 4 LED, un botón con relieve y una batería Li-Po de 1300 mAh que se carga por USB-C, con tapa de goma para evitar filtraciones. La lámina muestra la secuencia de uso: agarre, colocación, encendido, apagado y carga."]
+      ["Por qué", "En el trekking de noche, lo que hace tropezar está en el piso. Comparamos dos formas de iluminar: el terreno general desde arriba, con linterna de cabeza o de pecho, o el camino y sus obstáculos desde abajo, con linterna de calzado o de bastón."],
+      ["El camino", "Elegimos el bastón, porque ya lo llevás en la mano y apunta justo adonde vas a pisar. Diseñamos una carcasa de ABS que se coloca a presión y queda firme gracias a suplementos de goma en el encastre."],
+      ["Adónde llegamos", "Una linterna de 150 × 59 × 42 mm con 4 LED, botón con relieve para encontrarlo a oscuras y batería Li-Po de 1300 mAh con carga USB-C protegida por una tapa de goma. La lámina muestra toda la secuencia de uso: agarre, colocación, encendido, apagado y carga."]
     ],
     galeria: [
       ["lumina-uso.jpg", "En uso y fuera de uso."],
@@ -199,9 +200,9 @@ window.PROYECTOS = [
     tags: ["Mobiliario", "Madera maciza", "Producción artesanal"],
     portada: "apalache-portada.jpg",
     texto: [
-      ["Referencia", "La tradición de los artesanos amish de la madera."],
-      ["Construcción", "Nueve piezas de roble rojo: cuatro patas, cuatro travesaños encastrados y un asiento de unos 50 cm sacado del tronco, así que cada taburete es único. Las patas se curvan hidratando la madera y la pieza recibe tratamiento en autoclave para resistir el calor de una estufa a leña."],
-      ["Uso", "Es bajo para que lo usen los chicos, y también los adultos en ratos cortos."]
+      ["Por qué", "Queríamos un asiento bajo para estar junto a la estufa, a la altura de los chicos y cómodo para un adulto en ratos cortos."],
+      ["El camino", "Miramos a los artesanos amish y su forma de trabajar la madera maciza. El taburete tiene nueve piezas de roble rojo: cuatro patas curvadas hidratando la madera, cuatro travesaños encastrados y un asiento de unos 50 cm sacado directo del tronco."],
+      ["Adónde llegamos", "Como el asiento sale del tronco, cada taburete es único. Un tratamiento en autoclave lo prepara para aguantar el calor de una estufa a leña."]
     ],
     galeria: [
       ["apalache-maqueta.jpg", "Maqueta."],
@@ -221,8 +222,9 @@ window.PROYECTOS = [
     tags: ["Diseño centrado en el usuario", "Mecanismos", "Ergonomía"],
     portada: "tijera-portada.jpg",
     texto: [
-      ["La usuaria", "María restaura muebles en la terraza de su casa. Trabajaba con los muebles en el piso, pasaba mucho tiempo en malas posturas y no tenía dónde guardar lijas, pinceles y los vidrios que usa para raspar."],
-      ["La propuesta", "Una mesa que regula su altura con un mecanismo de doble tijera con corredera, en acero inoxidable, y una tapa de roble giratoria para rotar el mueble sin levantarlo. Debajo, tres cajones de acero para las herramientas."]
+      ["Por qué", "María restaura muebles en la terraza de su casa. Trabajaba con los muebles en el piso, pasaba horas en malas posturas y no tenía dónde guardar lijas, pinceles y los vidrios con los que raspa."],
+      ["El camino", "Partimos de sus gestos de trabajo. La mesa sube y baja con un mecanismo de doble tijera con corredera en acero inoxidable, y la tapa de roble gira para rotar el mueble sin levantarlo."],
+      ["Adónde llegamos", "Una mesa que se adapta a cada pieza y a la postura de quien la usa, con tres cajones de acero abajo para tener las herramientas a mano."]
     ],
     galeria: [
       ["tijera-concepto.jpg", "Concepto de producto."],
@@ -236,13 +238,13 @@ window.PROYECTOS = [
     id: "epifania",
     seccion: "grafico",
     titulo: "Epifanía",
-    bajada: "Juego de cartas ideado y diseñado desde cero: 72 cartas.",
+    bajada: "Un juego de cartas ideado y diseñado desde cero, con 72 cartas fuera de lo común.",
     anio: "",
     equipo: "",
     tags: ["Juego", "Ilustración", "Diseño de cartas"],
     portada: "epifania-tribu.jpg",
     texto: [
-      ["", "Un juego que busca romper con el formalismo de los juegos de cartas tradicionales, con cartas fuera de lo común. Diseñé las 72 cartas."]
+      ["", "Un juego de cartas pensado para romper con la seriedad de los juegos tradicionales, con cartas que no se parecen a nada conocido. Lo ideé y diseñé de punta a punta: las 72 cartas."]
     ],
     galeria: [
       ["epifania-cucaracha.jpg", "Cucaracha."],
@@ -261,7 +263,7 @@ window.PROYECTOS = [
     tags: ["Identidad", "Etiquetas", "Redes"],
     portada: "picoteo-logo.jpg",
     texto: [
-      ["", "Hice toda la estética visual: logo, etiquetas, listas de precios y piezas para Instagram. También llevé la cuenta @picoteo.almacen."]
+      ["", "Un emprendimiento de reparto de quesos, fiambres y dulces necesitaba verse como un almacén de confianza. Hice toda la identidad: logo, etiquetas, listas de precios y piezas para Instagram, y llevé la cuenta @picoteo.almacen."]
     ],
     galeria: [
       ["picoteo-etiquetas.jpg", "Variantes de etiqueta."],
@@ -282,8 +284,8 @@ window.PROYECTOS = [
     link: "https://claude.ai/artifact/My2aH7ZATEgWyrQhoSE8Ni",
     datos: [["8", "cortes para curvar 90° un tablero de 18 mm"], ["5", "datos de entrada"], ["2", "vistas: pieza plana y curvada"]],
     texto: [
-      ["Por qué", "Sale del Laboratorio de Maderas, donde curvamos la mesa para sillón con kerfing. La idea es tener el cálculo de los cortes a mano para la próxima pieza curva."],
-      ["Cómo funciona", "Cargás el espesor del material, la piel que queda sin cortar, el ancho de la sierra o la fresa CNC, el radio y el ángulo. Devuelve cuántos cortes hacer, cada cuánto y a qué profundidad, dibuja la pieza plana y curvada, y avisa si la combinación no va a cerrar."],
+      ["De dónde salió", "Del Laboratorio de Maderas. Para curvar la mesa para sillón tuvimos que calcular a mano cuántos cortes hacer y a qué distancia, y probar en cartón antes de cortar. Quise que la próxima pieza curva no empezara de cero."],
+      ["Cómo funciona", "Cargás el espesor del material, la piel que queda sin cortar, el ancho de la sierra o la fresa CNC, el radio y el ángulo. Te dice cuántos cortes hacer, cada cuánto y a qué profundidad, dibuja la pieza plana y curvada, y avisa si la combinación no va a cerrar."],
       ["Mi parte", "Definí qué tenía que resolver, qué datos pedir y cómo mostrar el resultado para usarlo en el taller. El código lo escribió Claude a partir de esas definiciones."]
     ],
     galeria: [
@@ -302,9 +304,9 @@ window.PROYECTOS = [
     portada: "ia-cpc.jpg",
     datos: [["4", "pantallas: lista, carga en vivo, resumen e historial"], ["4", "divisiones: Primera, Intermedia, Pre-Intermedia y M19"], ["1", "toque por acción: pensada para usar con una mano"]],
     texto: [
-      ["Diseño primero", "Antes de la app diseñé el flujo y las cuatro pantallas: armar la lista de titulares y suplentes, cargar en vivo con el reloj del partido, ver el resumen y consultar los partidos anteriores de cada división."],
-      ["Un toque por acción", "En la carga en vivo elegís la acción (tackle, ataque, disciplina, fijas o rival) y tocás la camiseta del jugador. Está pensada para usarse con una mano, parado en la cancha. El resumen se exporta a Excel o PDF."],
-      ["Desarrollo", "Con la interfaz definida, la app se desarrolló con Claude y guarda los partidos de cada división. Los nombres de las capturas son datos de prueba."]
+      ["De dónde salió", "Del rugby del Carrasco Polo Club. Las estadísticas de un partido se toman en vivo, parado al costado de la cancha y con el partido en juego, y hacía falta una herramienta pensada para ese momento y no para una oficina."],
+      ["Diseño primero", "Antes de programar diseñé el flujo y las cuatro pantallas: armar la lista de titulares y suplentes, cargar en vivo con el reloj del partido, ver el resumen y consultar los partidos anteriores de cada división. En la carga en vivo elegís la acción (tackle, ataque, disciplina, fijas o rival) y tocás la camiseta del jugador: un toque, con una mano."],
+      ["Adónde llegó", "Con la interfaz definida, la app se desarrolló con Claude. Guarda los partidos de Primera, Intermedia, Pre-Intermedia y M19, y el resumen se exporta a Excel o PDF. Los nombres de las capturas son datos de prueba."]
     ],
     galeria: [
       ["ia-cpc.jpg", "Las cuatro pantallas del flujo del partido (datos de prueba)."],
@@ -324,8 +326,8 @@ window.PROYECTOS = [
     link: "https://teofilo123herran-byte.github.io/finanzas/",
     datos: [["2", "monedas: pesos y dólares, con la cotización del día"], ["5", "secciones: inicio, movimientos, plan, tarjetas y resumen"], ["36", "cuotas como máximo en compras con tarjeta"]],
     texto: [
-      ["Qué resuelve", "Anotar gastos e ingresos y ver el saldo del mes, con lo que complica las cuentas acá: pesos y dólares, tarjetas de crédito con cierre y cuotas, y gastos fijos como UTE, OSE o el alquiler."],
-      ["Qué tiene", "Presupuesto por categoría con aviso al 80 %, metas de ahorro, deudas («lo que debo» y «me deben»), gastos divididos con otras personas y un resumen por mes o por año."],
+      ["De dónde salió", "De una necesidad propia: quería llevar mis cuentas en algo pensado para cómo se maneja la plata acá, con pesos y dólares, tarjetas con cierre y cuotas, y gastos fijos como UTE, OSE o el alquiler."],
+      ["Qué tiene", "Saldo del mes, presupuesto por categoría con aviso al 80 %, metas de ahorro, deudas («lo que debo» y «me deben»), gastos divididos con otras personas y un resumen por mes o por año, todo con la cotización del día."],
       ["Cómo funciona", "Se instala como app en el celular o la compu y funciona sin conexión. Con cuenta de Google guarda los datos en la nube y cada persona ve solo lo suyo. Está publicada en GitHub Pages; las capturas usan datos de ejemplo."]
     ],
     galeria: [
@@ -345,8 +347,8 @@ window.PROYECTOS = [
     portada: "ia-sgi-portada.jpg",
     datos: [["8", "frecuencias, de semanal a anual"], ["4", "estados: pendiente, en curso, bloqueada y finalizada"], ["2", "vistas: equipo y mis tareas"]],
     texto: [
-      ["El problema", "El equipo sigue tareas que se repiten, como controles, inspecciones y registros, y necesitaba ver en un solo lugar qué tiene cada uno, qué vence y qué está trabado."],
-      ["Cómo funciona", "Arriba, el estado por responsable. Abajo, cada tarea con su frecuencia, su próximo vencimiento, el último avance y el vínculo a su planilla. Se puede registrar un avance, comentar, adjuntar un archivo o marcar que una tarea necesita apoyo, y las vencidas quedan a la vista."],
+      ["De dónde salió", "De mi trabajo en el Sistema de Gestión Integrado. El equipo sigue tareas que se repiten, como controles, inspecciones y registros, y necesitaba ver en un solo lugar qué tiene cada uno, qué vence y qué está trabado."],
+      ["Cómo funciona", "Arriba, el estado por responsable. Abajo, cada tarea con su frecuencia, su próximo vencimiento, el último avance y el vínculo a su planilla. Se puede registrar un avance, comentar, adjuntar un archivo o pedir apoyo, y las vencidas quedan a la vista."],
       ["Nota", "Es una herramienta interna: las capturas usan datos de ejemplo y los responsables no son reales."]
     ],
     galeria: [
@@ -366,8 +368,8 @@ window.PROYECTOS = [
     link: "https://claude.ai/artifact/RY3iRyJaQNJNincRbPPHP2",
     datos: [["12", "agentes especializados"], ["1", "director que reparte los pedidos"]],
     texto: [
-      ["Qué es", "Configuré doce agentes, cada uno con sus instrucciones, su criterio y su forma de entregar: diseñador industrial, diseñador gráfico, escritor, investigador, un crítico que revisa como jurado, profesora, coordinadora, desarrollador web y otros. Un director recibe cada pedido y decide quién trabaja y en qué orden."],
-      ["La maqueta", "Para verlos trabajar dibujé la planta de una oficina, y la página la muestra en 3D: cada agente tiene su despacho y le lleva la hoja al siguiente."],
+      ["De dónde salió", "Uso la IA para la facultad, el trabajo y cosas personales, y cada tipo de pedido necesita un criterio distinto. La idea fue organizarla como un estudio, con especialistas."],
+      ["Qué es", "Armé doce agentes, cada uno con sus instrucciones, su criterio y su forma de entregar. Hay diseñador industrial, diseñador gráfico, escritor, investigador, un crítico que revisa como jurado, profesora, coordinadora, desarrollador web y otros. Un director recibe cada pedido y decide quién trabaja y en qué orden. Para verlos trabajar dibujé la planta de una oficina, y la página la muestra en 3D: cada agente tiene su despacho y le lleva la hoja al siguiente."],
       ["En la práctica", "Este portfolio salió de ese equipo: el diseñador gráfico propuso la línea visual, el desarrollador web la programó y el crítico la revisó antes de publicarla."]
     ],
     galeria: [

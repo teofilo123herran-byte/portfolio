@@ -200,11 +200,27 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .mats b{font-size:14px;margin-top:6px}.mats small{font-size:12.5px;color:var(--soft);line-height:1.3}
 .mats .sw{display:block;height:78px;border-radius:10px;box-shadow:0 6px 14px #0d1b451f,inset 0 0 0 1px #0000001a;transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
 .mats li:hover .sw{transform:translateY(-4px) rotate(-3deg)}
-.sw.madera{background:repeating-radial-gradient(ellipse 160% 34% at 20% 120%,#b77a43 0 3px,#cf975c 3px 7px,#c48a50 7px 9px),#c48a50}
-.sw.ceramica{background:radial-gradient(circle at 20% 30%,#0000000f 1px,transparent 1.6px) 0 0/7px 7px,radial-gradient(circle at 70% 60%,#ffffff55 1px,transparent 1.8px) 0 0/9px 9px,linear-gradient(160deg,#ead8c3,#d9bd9f)}
-.sw.esmalte{background:radial-gradient(ellipse 60% 40% at 30% 22%,#ffffffb3,transparent 60%),linear-gradient(150deg,#1e8f8a,#0d4f6b 60%,#3a2b6b)}
-.sw.vidrio{background:radial-gradient(circle at 28% 40%,#ffffffaa 0 2px,transparent 2.6px),radial-gradient(circle at 66% 66%,#ffffff88 0 3px,transparent 3.6px),radial-gradient(circle at 76% 26%,#ffffff99 0 1.6px,transparent 2.2px),linear-gradient(135deg,#9fd8b4cc,#3f8f6bcc 70%),#e9f5ee;box-shadow:0 6px 14px #0d1b451f,inset 0 0 0 2px #ffffff80,inset 0 0 0 3px #2f7a5655}
-.sw.pla{background:repeating-linear-gradient(0deg,#f06b1d 0 2px,#ff8a3d 2px 3.4px),#ff7a1a}
+.sw.madera{background:url(img/tx-madera.jpg) center/cover}
+.sw.ceramica{background:url(img/tx-ceramica.jpg) center/cover}
+.sw.esmalte{background:url(img/tx-esmalte.jpg) center/cover}
+.sw.vidrio{background:url(img/tx-vidrio.jpg) center/cover;box-shadow:0 6px 14px #0d1b451f,inset 0 0 0 2px #ffffff80,inset 0 0 0 3px #2f7a5655}
+.sw.pla{background:url(img/tx-pla.jpg) center/cover}
+.mats .sw{position:relative;overflow:hidden}
+.mats .sw::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff55 48%,transparent 60%);transform:translateX(-120%);transition:transform .7s}
+.mats li:hover .sw::after{transform:translateX(120%)}
+/* Sobre mí: animaciones al entrar en pantalla */
+.anim .yo .pl{opacity:0;transform:rotate(-12deg) translateY(30px);transition:transform .8s cubic-bezier(.3,1.4,.5,1),opacity .4s}
+.anim .yo img{opacity:0;transform:translateX(-50%) translateY(18%) scale(.92);transition:transform .9s cubic-bezier(.25,1.3,.5,1) .35s,opacity .4s .35s}
+.anim .yo .skf path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s ease .9s}
+.anim.on .yo .pl{opacity:1;transform:rotate(-2.5deg)}
+.anim.on .yo img{opacity:1;transform:translateX(-50%)}
+.anim.on .yo .skf path{stroke-dashoffset:0}
+.anim .peg .chips .tool{opacity:0;translate:0 -60px;transition:translate .6s cubic-bezier(.3,1.5,.5,1),opacity .2s}
+.anim.on .peg .chips .tool{opacity:1;translate:0 0}
+.anim.on .peg .chips .tool.llega{animation:hamaca 1.2s ease-out}
+.anim .mats li{opacity:0;transform:translateY(24px) rotate(-6deg) scale(.9);transition:transform .55s cubic-bezier(.3,1.5,.5,1),opacity .3s}
+.anim.on .mats li{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.anim *{transition:none!important;animation:none!important}}
 @media(max-width:720px){.yo{max-width:260px}.mats li{width:calc(50% - 8px)}}
 </style>
 <main>
@@ -711,6 +727,22 @@ document.getElementById('copiar').addEventListener('click', async e => {
   setTimeout(() => { b.textContent = 'Copiar mail'; }, 2000);
 });
 }
+
+// Sobre mí: se arma al entrar en pantalla
+(() => {
+  const sec = document.getElementById('sobre-mi'); if (!sec || !('IntersectionObserver' in window)) return;
+  sec.classList.add('anim');
+  sec.querySelectorAll('.yo .skf path').forEach(p => p.setAttribute('pathLength', '1'));
+  const tags = [...sec.querySelectorAll('.peg .chips .tool')], mats = [...sec.querySelectorAll('.mats li')];
+  tags.forEach((el, i) => el.style.transitionDelay = (0.5 + i * 0.12) + 's');
+  mats.forEach((el, i) => el.style.transitionDelay = (0.3 + i * 0.1) + 's');
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; io.disconnect(); sec.classList.add('on');
+    tags.forEach((el, i) => setTimeout(() => { el.classList.add('llega'); setTimeout(() => { el.classList.remove('llega'); el.style.transitionDelay = ''; }, 1300); }, 900 + i * 120));
+    setTimeout(() => mats.forEach(el => el.style.transitionDelay = ''), 2500);
+  }), { threshold: 0.18 });
+  io.observe(sec);
+})();
 </script>
 </body>
 </html>
