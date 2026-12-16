@@ -356,22 +356,31 @@ window.PROYECTOS = [
     id: "cpc-stats",
     seccion: "ia",
     titulo: "CPC Rugby · Stats",
-    bajada: "App de celular para cargar las estadísticas de un partido de rugby en vivo, desde el costado de la cancha.",
+    bajada: "La app del Carrasco Polo Club para armar la lista del partido y cargar las estadísticas en vivo, entre varios celulares a la vez.",
     curso: "App propia · Carrasco Polo Club",
     anio: "2026",
     equipo: "Diseño de interfaz: Teófilo Herrán. Desarrollo con Claude (IA).",
     tags: ["Diseño de interfaz", "App", "IA"],
-    portada: "ia-cpc.jpg",
-    datos: [["4", "pantallas: lista, carga en vivo, resumen e historial"], ["4", "divisiones: Primera, Intermedia, Pre-Intermedia y M19"], ["1", "toque por acción: pensada para usar con una mano"]],
+    portada: "cpc-app-82.jpg",
+    video: "cpc-video.mp4",
+    poster: "cpc-video-poster.jpg",
+    datos: [["4", "planteles: Primera, Intermedia, Pre-Intermedia y M19"], ["En vivo", "entre varios celulares a la vez"], ["1", "toque por acción: pensada para usar con una mano"]],
     texto: [
-      ["", "Salió del rugby del Carrasco Polo Club. Las estadísticas de un partido se toman en vivo, parado al costado de la cancha y con el partido en juego, así que hacía falta algo pensado para ese momento y no para una oficina."],
-      ["", "Antes de programar diseñé el flujo y las cuatro pantallas: armar la lista, cargar en vivo con el reloj del partido, ver el resumen y consultar partidos anteriores. En la carga elegís la acción y tocás la camiseta del jugador: un toque, con una mano. Con la interfaz definida, la app se desarrolló con Claude, guarda los partidos de cada división y exporta el resumen a Excel o PDF. Los nombres de las capturas son datos de prueba."]
+      ["", "Salió del rugby del Carrasco Polo Club. Las estadísticas de un partido se toman en vivo, parado al costado de la cancha y con el partido en juego, así que hacía falta algo pensado para ese momento y no para una oficina. Y tenía que servirle a cualquier entrenador, sin depender de mi cuenta ni de mi celular."],
+      ["", "Antes de programar diseñé el recorrido completo. Entrás eligiendo tu plantel y su contraseña. El fixture se sube desde un Excel y cada fecha arma su partido. Armás la lista tocando titulares y suplentes, y sale sola la imagen de los convocados para mandar al grupo. Durante el partido elegís la acción y tocás la camiseta del jugador: un toque, con una mano. Varios celulares pueden cargar a la vez y todo se junta en vivo; si no hay señal, guarda en el teléfono y sube cuando vuelve."],
+      ["", "Con la interfaz definida, la app se desarrolló con Claude. Los partidos quedan guardados por año y por torneo, con el reporte jugador por jugador. El video muestra cómo se usa de punta a punta."]
     ],
     galeria: [
-      ["ia-cpc.jpg", "Las cuatro pantallas del flujo del partido (datos de prueba)."],
-      ["ia-cpc-vivo.jpg", "Carga en vivo: marcador, reloj y camisetas para tocar."]
+      ["cpc-app-12.jpg", "Entrar: elegís el plantel y ponés su contraseña."],
+      ["cpc-app-32.jpg", "Fixture: se sube desde Excel y cada fecha arma su partido."],
+      ["cpc-app-42.jpg", "La lista: titulares y suplentes con un toque."],
+      ["cpc-app-52.jpg", "Convocados: la imagen lista para mandar al grupo."],
+      ["cpc-app-82.jpg", "En vivo: reloj del partido, marcador y acciones."],
+      ["cpc-app-92.jpg", "Varios celulares cargando el mismo partido a la vez."],
+      ["cpc-app-102.jpg", "Stats y reportes por año y torneo."]
     ]
   },
+
   {
     id: "mis-finanzas",
     seccion: "ia",

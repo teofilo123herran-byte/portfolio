@@ -249,6 +249,7 @@ nav div a:last-child i:last-child,#bar nav a:last-child i:last-child{display:non
 .card .first{position:absolute;top:10px;right:12px;background:#ffd23f;color:#0b1640;font-weight:700;font-size:12px;padding:4px 10px;transform:rotate(3deg);box-shadow:0 2px 6px #0003}
 .firstl{color:var(--mat);font-weight:700}
 .firstn{margin:14px 0 0;padding:10px 14px;border-left:4px solid #ffd23f;background:#fff8dc;color:#3a3420;font-size:15px;line-height:1.5;max-width:560px}
+.vid{margin:28px auto 8px;max-width:360px;text-align:center}.vid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#0b1640;box-shadow:0 14px 34px #0d1b4540}.vid p{font-size:14px;color:var(--soft);margin-top:8px}
 </style>
 <main>
 <section class="band" id="sobre-mi">
@@ -688,7 +689,7 @@ const open = id => {
 <figure${white(p.id) ? ' class="contain"' : ''}><span class="tape"></span><img src="img/${esc(p.portada)}" alt="${esc(p.titulo)}"></figure></div>
 ${p.datos ? `<div class="nums">${p.datos.map(d => `<div class="num"><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div>`).join('')}</div>` : '<div style="height:40px"></div>'}
 <div class="txt">${p.texto.map(t => Array.isArray(t) ? `${t[0] ? `<h3>${esc(t[0])}</h3>` : ''}<p>${esc(t[1])}</p>` : `<p>${esc(t)}</p>`).join('')}${p.equipo ? `<p class="team">${p.seccion === 'ia' ? '' : 'Equipo: '}${esc(p.equipo)}</p>` : ''}${p.link && /^https:\/\//.test(p.link) ? `<p><a class="btn probar" href="${esc(p.link)}" target="_blank" rel="noopener">Probar la herramienta ↗</a></p>` : ''}</div>
-<div class="gal">${(p.galeria || []).map(g => `<figure><img src="img/${esc(g[0])}" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('')}</div>${p.carpeta ? `<div class="carp"><div><b>¿Querés ver todo el proceso?</b><span>La carpeta completa del proyecto, tal como se entregó.</span></div><a class="btn" href="${esc(p.carpeta)}" target="_blank" rel="noopener">Ver carpeta completa (PDF) ↗</a></div>` : ''}
+${p.video ? `<div class="vid"><video src="img/${esc(p.video)}" ${p.poster ? `poster="img/${esc(p.poster)}"` : ''} controls playsinline preload="metadata"></video><p>Video: cómo se usa, de punta a punta.</p></div>` : ''}<div class="gal">${(p.galeria || []).map(g => `<figure><img src="img/${esc(g[0])}" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('')}</div>${p.carpeta ? `<div class="carp"><div><b>¿Querés ver todo el proceso?</b><span>La carpeta completa del proyecto, tal como se entregó.</span></div><a class="btn" href="${esc(p.carpeta)}" target="_blank" rel="noopener">Ver carpeta completa (PDF) ↗</a></div>` : ''}
 <nav class="pn" aria-label="Otros proyectos"><a href="#p-${esc(prev.id)}"><small>← Anterior</small><b>${esc(prev.titulo)}</b></a><a href="#p-${esc(next.id)}"><small>Siguiente →</small><b>${esc(next.titulo)}</b></a></nav>`;
   if (!det.classList.contains('on')) back = document.activeElement;
   det.classList.add('on'); document.body.classList.add('lock'); peek.classList.remove('on');
