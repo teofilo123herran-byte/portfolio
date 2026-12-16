@@ -222,6 +222,11 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .anim.on .mats li{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.anim *{transition:none!important;animation:none!important}}
 @media(max-width:720px){.yo{max-width:260px}.mats li{width:calc(50% - 8px)}}
+.carp{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:34px 0 10px;padding:22px 26px;border-radius:10px;background:var(--mat);color:#fff;
+ background-image:linear-gradient(#ffffff1f 1px,transparent 1px),linear-gradient(90deg,#ffffff1f 1px,transparent 1px);background-size:24px 24px}
+.carp b{display:block;font-size:19px;margin-bottom:3px}.carp span{opacity:.85;font-size:14.5px}
+.carp .btn{background:#fff;color:var(--mat);border:none;font-weight:700}
+.carp .btn:hover{background:var(--yellow,#ffd23f);color:#0b1640}
 </style>
 <main>
 <section class="band" id="sobre-mi">
@@ -665,7 +670,7 @@ const open = id => {
 <figure${white(p.id) ? ' class="contain"' : ''}><span class="tape"></span><img src="img/${esc(p.portada)}" alt="${esc(p.titulo)}"></figure></div>
 ${p.datos ? `<div class="nums">${p.datos.map(d => `<div class="num"><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div>`).join('')}</div>` : '<div style="height:40px"></div>'}
 <div class="txt">${p.texto.map(t => Array.isArray(t) ? `${t[0] ? `<h3>${esc(t[0])}</h3>` : ''}<p>${esc(t[1])}</p>` : `<p>${esc(t)}</p>`).join('')}${p.equipo ? `<p class="team">${p.seccion === 'ia' ? '' : 'Equipo: '}${esc(p.equipo)}</p>` : ''}${p.link && /^https:\/\//.test(p.link) ? `<p><a class="btn probar" href="${esc(p.link)}" target="_blank" rel="noopener">Probar la herramienta ↗</a></p>` : ''}</div>
-<div class="gal">${(p.galeria || []).map(g => `<figure><img src="img/${esc(g[0])}" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('')}</div>
+<div class="gal">${(p.galeria || []).map(g => `<figure><img src="img/${esc(g[0])}" alt="${esc(g[1])}" loading="lazy"><figcaption>${esc(g[1])}</figcaption></figure>`).join('')}</div>${p.carpeta ? `<div class="carp"><div><b>¿Querés ver todo el proceso?</b><span>La carpeta completa del proyecto, tal como se entregó.</span></div><a class="btn" href="${esc(p.carpeta)}" target="_blank" rel="noopener">Ver carpeta completa (PDF) ↗</a></div>` : ''}
 <nav class="pn" aria-label="Otros proyectos"><a href="#p-${esc(prev.id)}"><small>← Anterior</small><b>${esc(prev.titulo)}</b></a><a href="#p-${esc(next.id)}"><small>Siguiente →</small><b>${esc(next.titulo)}</b></a></nav>`;
   if (!det.classList.contains('on')) back = document.activeElement;
   det.classList.add('on'); document.body.classList.add('lock'); peek.classList.remove('on');

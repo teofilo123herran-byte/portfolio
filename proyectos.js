@@ -10,12 +10,13 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Manuel Chans, Guillermo Di Leoni y Teófilo Herrán",
     tags: ["Diseño de servicios", "Diseño participativo", "Editorial"],
+    carpeta: "carpetas/carpeta-recreo.pdf",
     portada: "recreo-portada.jpg",
     datos: [["501", "alumnos en doble turno"], ["24", "maestras"], ["0", "personas a cargo del mantenimiento"]],
     texto: [
-      ["Por qué", "La Escuela N.º 309 de Santa Catalina tiene 501 alumnos en doble turno, 24 maestras y nadie que se ocupe del mantenimiento. Cuando relevamos el recreo con los chicos aparecieron juegos rotos que pueden lastimar, patios enteros que nadie usa y chicos que no saben qué hacer en ese rato."],
-      ["El camino", "El desafío no era crear algo nuevo sino recuperar lo que ya existe y sostenerlo en el tiempo, porque sin alguien que lo cuide cualquier juego nuevo termina igual. Por eso, en vez de una obra, diseñamos un método para que la propia escuela recupere un espacio a la vez, apoyándose en quienes ya tiene cerca: maestras que conocen a cada chico, familias con algún oficio, vecinos y organizaciones del barrio."],
-      ["Adónde llegamos", "Una libreta impresa con siete pasos, desde escuchar a los chicos hasta estrenar y cuidar el espacio, una red de contactos y una cuenta de Gmail con todo listo para reimprimir. Cuando un patio queda recuperado, el recorrido vuelve a empezar con el siguiente: la escuela no depende de nosotros para seguir."]
+      ["Cómo lo abordamos", "La Escuela N.º 309 de Santa Catalina tiene 501 alumnos en doble turno, 24 maestras y nadie que se ocupe del mantenimiento. Cuando relevamos el recreo con los chicos aparecieron juegos rotos que pueden lastimar, patios enteros que nadie usa y chicos que no saben qué hacer en ese rato."],
+      ["La propuesta", "El desafío no era crear algo nuevo sino recuperar lo que ya existe y sostenerlo en el tiempo, porque sin alguien que lo cuide cualquier juego nuevo termina igual. Por eso, en vez de una obra, diseñamos un método para que la propia escuela recupere un espacio a la vez, apoyándose en quienes ya tiene cerca: maestras que conocen a cada chico, familias con algún oficio, vecinos y organizaciones del barrio."],
+      ["Conclusiones", "Una libreta impresa con siete pasos, desde escuchar a los chicos hasta estrenar y cuidar el espacio, una red de contactos y una cuenta de Gmail con todo listo para reimprimir. La conclusión a la que llegamos es que el valor del proyecto no está en un patio terminado, sino en que la escuela pueda recuperar sus espacios por sí misma, una y otra vez."]
     ],
     galeria: [
       ["recreo-escuela.jpg", "La escuela y sus espacios de juego."],
@@ -25,7 +26,8 @@ window.PROYECTOS = [
       ["recreo-libreta-tapa.jpg", "Tapa de la libreta A5."],
       ["recreo-libreta-camino.jpg", "El camino de siete pasos."],
       ["recreo-libreta-paso1.jpg", "Paso 1: preguntas para escuchar a los chicos."],
-      ["recreo-entregables.jpg", "Lo que se entrega a la escuela."]
+      ["recreo-entregables.jpg", "Lo que se entrega a la escuela."],
+      ["cp-recreo-6.jpg", "La propuesta."]
     ]
   },
   {
@@ -37,18 +39,23 @@ window.PROYECTOS = [
     anio: "2025",
     equipo: "Manuel Chans, Teófilo Herrán y Federico Praderi",
     tags: ["Mobiliario urbano", "Ergonomía", "Planos técnicos"],
+    carpeta: "carpetas/carpeta-enroque.pdf",
     portada: "enroque-portada.jpg",
     datos: [["10,5 %", "de los encuestados conocía y usaba el deck"], ["2,08 m", "de largo, para tres personas"], ["90°", "tope de la bisagra del tablero"]],
     texto: [
-      ["Por qué", "La premisa «Convivir» pedía algo sin anclajes fijos que invitara a usar los espacios públicos de la Udelar. Elegimos el deck de la cantina de Ingeniería, grande, frente a la rambla y casi siempre vacío. En la encuesta, solo el 10,5 % lo conocía y lo usaba: el lugar estaba, faltaba un motivo para quedarse."],
-      ["El camino", "El motivo fue el juego. Un banco de tres cuerpos cuyo respaldo central, de acrílico con el tablero grabado, baja con una bisagra hasta un tope a 90° y queda como mesa de ajedrez entre dos personas. Con el respaldo arriba, vuelve a ser un banco para tres. Las medidas salen de simuladores y percentiles de la población uruguaya: asiento a 45 cm, 38 cm de profundidad, apoyabrazos de 18 cm."],
-      ["Adónde llegamos", "Un producto resuelto para fabricarse: caño de acero de 30 × 30 y 50 × 30 mm, eucalipto clear de 20 mm y acrílico de 20 mm, con detalles como la separación entre respaldos para que nadie se atrape los dedos. La carpeta cierra con proveedores, costos, marca y láminas técnicas con despiece."]
+      ["Cómo lo abordamos", "La premisa «Convivir» pedía algo sin anclajes fijos que invitara a usar los espacios públicos de la Udelar. Elegimos el deck de la cantina de Ingeniería, grande, frente a la rambla y casi siempre vacío. En la encuesta, solo el 10,5 % lo conocía y lo usaba: el lugar estaba, faltaba un motivo para quedarse."],
+      ["La propuesta", "El motivo fue el juego. Un banco de tres cuerpos cuyo respaldo central, de acrílico con el tablero grabado, baja con una bisagra hasta un tope a 90° y queda como mesa de ajedrez entre dos personas. Con el respaldo arriba, vuelve a ser un banco para tres. Las medidas salen de simuladores y percentiles de la población uruguaya: asiento a 45 cm, 38 cm de profundidad, apoyabrazos de 18 cm."],
+      ["Conclusiones", "El banco transforma un deck desconocido en un lugar de encuentro, descanso y juego, y ataca lo que detectamos en encuestas, entrevistas y observaciones: no había un motivo para quedarse. Además quedó resuelto para fabricarse, con caño de acero de 30 × 30 y 50 × 30 mm, eucalipto clear y acrílico de 20 mm, detalles como la separación entre respaldos para que nadie se atrape los dedos, y una carpeta con proveedores, costos, marca y láminas técnicas con despiece."]
     ],
     galeria: [
       ["enroque-ficha.jpg", "Ficha de producto."],
       ["enroque-variaciones.jpg", "Variaciones de color de la estructura y respaldo usado como tablero."],
       ["enroque-plano.jpg", "Plano general con vistas y cotas."],
-      ["enroque-despiece.jpg", "Despiece y lista de piezas."]
+      ["enroque-despiece.jpg", "Despiece y lista de piezas."],
+      ["cp-enroque-11.jpg", "Alternativa desarrollada: el sillón de cuerpos que se transforma en mesa."],
+      ["cp-enroque-35.jpg", "Secuencia de uso: acercarse, sentarse y bajar el tablero."],
+      ["cp-enroque-39.jpg", "Proxemia: distancias entre quienes usan el banco y el deck."],
+      ["cp-enroque-47.jpg", "Diseño universal: equidad de uso."]
     ]
   },
   {
@@ -60,18 +67,21 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Julia Soares, Lucía Derquin, Teófilo Herrán y Federico Praderi",
     tags: ["Madera", "Kerfing", "Prototipo 1:1"],
+    carpeta: "carpetas/carpeta-mesa.pdf",
     portada: "mesa-portada.jpg",
     datos: [["60 × 30 × 30", "cm"], ["Pino y cedro", "laterales y superficies de apoyo"], ["Tarugos", "y encolado en las uniones"]],
     texto: [
-      ["Por qué", "Cuando estás en el sillón, la mesa ratona siempre queda lejos. Queríamos un lugar para la taza, el libro o el celular sin tener que estirarse ni levantarse."],
-      ["El camino", "La respuesta fue una mesa que se mete abajo del sillón: la base se desliza por debajo y la tapa queda justo en la zona de alcance. Para lograr la curva usamos kerfing, cortes parciales que dejan doblar la madera. Antes de tocar la sierra armamos una maqueta 1:1 en cartón para ajustar ángulos, ganar estabilidad y calcular cada cuánto cortar."],
-      ["Adónde llegamos", "Una mesa de 60 × 30 × 30 cm construida en el taller de la facultad, con laterales de pino, superficies de apoyo de cedro y uniones con tarugos y encolado. De este proyecto salió después la calculadora de kerf."]
+      ["Cómo lo abordamos", "Cuando estás en el sillón, la mesa ratona siempre queda lejos. Queríamos un lugar para la taza, el libro o el celular sin tener que estirarse ni levantarse."],
+      ["La propuesta", "La respuesta fue una mesa que se mete abajo del sillón: la base se desliza por debajo y la tapa queda justo en la zona de alcance. Para lograr la curva usamos kerfing, cortes parciales que dejan doblar la madera. Antes de tocar la sierra armamos una maqueta 1:1 en cartón para ajustar ángulos, ganar estabilidad y calcular cada cuánto cortar."],
+      ["Conclusiones", "Una mesa de 60 × 30 × 30 cm construida en el taller de la facultad, con laterales de pino, superficies de apoyo de cedro y uniones con tarugos y encolado. De este proyecto salió después la calculadora de kerf."]
     ],
     galeria: [
       ["mesa-bocetos.jpg", "Primeros bocetos e inspiración."],
       ["mesa-maqueta.jpg", "Maqueta 1:1 en cartón y boceto final."],
       ["mesa-curvado.jpg", "Proceso de curvado con kerfing."],
-      ["mesa-resultado.jpg", "Resultado en el taller, antes del lijado y barnizado."]
+      ["mesa-resultado.jpg", "Resultado en el taller, antes del lijado y barnizado."],
+      ["cp-mesa-4.jpg", "Armado y curvado en el taller."],
+      ["cp-mesa-6.jpg", "Lámina final de la mesa para sillón."]
     ]
   },
   {
@@ -83,19 +93,22 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Julia Soares, Tamar Scampini y Teófilo Herrán",
     tags: ["Cerámica", "Moldes de yeso", "Esmaltes"],
+    carpeta: "carpetas/carpeta-vajilla.pdf",
     portada: "ceramica-portada.jpg",
     datos: [["200 ml", "capacidad del vaso"], ["1040 °C", "temperatura de horneado"], ["7 mm", "de espesor de pared"]],
     texto: [
-      ["Por qué", "El encargo era una vajilla para la cantina de la FADU. Quisimos que la forma hablara del lugar, así que tomamos como referencia la arquitectura de la facultad y en especial el estanque."],
-      ["El camino", "De los bocetos salió una familia que se apila: los platos encajan entre sí y el vaso se apoya en ellos. Modelamos la matriz en Fusion 360, la imprimimos en ABS y con ella hicimos los moldes de yeso. Colamos dos piezas de cada una con paredes de 7 mm y las horneamos a 1040 °C, subiendo 2,5 °C por minuto. Para la terminación armamos un triaxial con Rubí, blanco mate y blanco brillante con 3 % de óxido de hierro."],
-      ["Adónde llegamos", "Piezas esmaltadas por soplado afuera y por vertido adentro. En la entrega comprobamos lo que importaba: el vaso contiene 200 ml y los platos se apilan bien."]
+      ["Cómo lo abordamos", "El encargo era una vajilla para la cantina de la FADU. Quisimos que la forma hablara del lugar, así que tomamos como referencia la arquitectura de la facultad y en especial el estanque."],
+      ["La propuesta", "De los bocetos salió una familia que se apila: los platos encajan entre sí y el vaso se apoya en ellos. Modelamos la matriz en Fusion 360, la imprimimos en ABS y con ella hicimos los moldes de yeso. Colamos dos piezas de cada una con paredes de 7 mm y las horneamos a 1040 °C, subiendo 2,5 °C por minuto. Para la terminación armamos un triaxial con Rubí, blanco mate y blanco brillante con 3 % de óxido de hierro, y esmaltamos el exterior por soplado y el interior por vertido."],
+      ["Conclusiones", "En la entrega comprobamos que el vaso contiene 200 ml y que los platos se apilan bien. El triaxial nos enseñó algo que no esperábamos: el Rubí se granula al mezclarse y deja pequeños puntos de color. Nos quedó pendiente terminar de esmaltar todas las piezas, pero el resultado nos dejó conformes."]
     ],
     galeria: [
       ["ceramica-bocetos.jpg", "Bocetos, referencia del estanque y modelo 3D."],
       ["ceramica-matriz.jpg", "Matriz impresa en ABS."],
       ["ceramica-colada.jpg", "Colada en el molde de yeso."],
       ["ceramica-triaxial.jpg", "Resultado del triaxial de esmaltes."],
-      ["ceramica-resultado.jpg", "Piezas terminadas."]
+      ["ceramica-resultado.jpg", "Piezas terminadas."],
+      ["cp-vajilla-6.jpg", "Ficha de colada."],
+      ["cp-vajilla-13.jpg", "Resultado final."]
     ]
   },
   {
@@ -107,18 +120,20 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Manuel Chans y Teófilo Herrán",
     tags: ["Vidrio", "Fusión", "Cliente real"],
+    carpeta: "carpetas/carpeta-vidrio.pdf",
     portada: "vidrio-portada.jpg",
     datos: [["800 °C", "fusión total, 15 minutos"], ["4 mm", "vidrio plano de base"], ["VB", "la botella compatible con el vidrio plano"]],
     texto: [
-      ["Por qué", "Cuchara Food Design, un estudio uruguayo de diseño gastronómico, necesitaba bandejas para que las mozas sirvan en sus eventos. Tenían que ser fáciles de manejar, repetibles y funcionar solas o en conjunto."],
-      ["El camino", "Trabajamos con el estudio prueba por prueba. El vidrio de base pasó de 6 a 4 mm porque pesaba demasiado, los huecos para bocados se fueron y una espiral inspirada en la vía láctea quedó por el camino. La forma final es orgánica y toma de referencia los humedales de Uruguay. En material, probamos molienda de botellas de vino de dos fábricas: la VB fue compatible con el vidrio plano y la VA se quebró."],
-      ["Adónde llegamos", "Bandejas de vidrio fusionado hechas con botellas verdes recicladas y vidrio plano, con fusión total a 800 °C durante 15 minutos, discutidas y aprobadas con un cliente real."]
+      ["Cómo lo abordamos", "Cuchara Food Design, un estudio uruguayo de diseño gastronómico, necesitaba bandejas para que las mozas sirvan en sus eventos. Tenían que ser fáciles de manejar, repetibles y funcionar solas o en conjunto."],
+      ["La propuesta", "Trabajamos con el estudio prueba por prueba. El vidrio de base pasó de 6 a 4 mm porque pesaba demasiado, los huecos para bocados se fueron y una espiral inspirada en la vía láctea quedó por el camino. La forma final es orgánica y toma de referencia los humedales de Uruguay. En material, probamos molienda de botellas de vino de dos fábricas: la VB fue compatible con el vidrio plano y la VA se quebró."],
+      ["Conclusiones", "Una pieza que responde a lo que pedían Cuchara y los docentes, con una lectura no literal de los humedales que le da textura y movimiento. De la exploración nos llevamos cómo cambian los resultados al mezclar granulometrías y colores, y lo determinante que es la compatibilidad: la molienda VB funcionó y la VA se quebró, como habíamos previsto. Fusión total a 800 °C durante 15 minutos, con botellas verdes recicladas y vidrio plano."]
     ],
     galeria: [
       ["vidrio-pruebas.jpg", "Primeras pruebas de molienda, color y forma."],
       ["vidrio-compatibilidad.jpg", "Prueba de compatibilidad entre botellas VA y VB."],
       ["vidrio-pre.jpg", "Piezas antes del horneado."],
-      ["vidrio-final.jpg", "Resultado final después de la fusión."]
+      ["vidrio-final.jpg", "Resultado final después de la fusión."],
+      ["cp-vidrio-7.jpg", "Piezas antes y después del horneado, y conclusiones."]
     ]
   },
   {
@@ -130,19 +145,22 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Manuel Chans, Pilar Fernández y Teófilo Herrán",
     tags: ["Espacio público", "Sistema", "Acero cortado a láser"],
+    carpeta: "carpetas/carpeta-rosedal.pdf",
     portada: "rosedal-portada.jpg",
     datos: [["12", "bicicletas en dos bicicleteros"], ["100 m", "entre cada hito"], ["Km 0", "en la Cafetería Rosedal"]],
     texto: [
-      ["Por qué", "Recorriendo el Parque Prado, observando y hablando con la gente, vimos dos cosas: la Cafetería Rosedal pasaba desapercibida y los ciclistas no tenían dónde dejar la bici."],
-      ["El camino", "Juntamos los dos problemas. Junto a la cafetería, un bicicletero de dos módulos para seis bicicletas cada uno, con estructura de acero, chapa calada a láser con la rosa del logo, uniones soldadas y pintura electrostática verde. Y por el parque, tocones cada 100 metros que marcan las distancias tomando la cafetería como Km 0 de los recorridos que corredores y ciclistas ya hacen."],
-      ["Adónde llegamos", "La cafetería deja de ser solo un destino y se vuelve punto de referencia del parque, sin recurrir a la señalización de siempre."]
+      ["Cómo lo abordamos", "Recorriendo el Parque Prado, observando y hablando con la gente, vimos dos cosas: la Cafetería Rosedal pasaba desapercibida y los ciclistas no tenían dónde dejar la bici."],
+      ["La propuesta", "Juntamos los dos problemas. Junto a la cafetería, un bicicletero de dos módulos para seis bicicletas cada uno, con estructura de acero, chapa calada a láser con la rosa del logo, uniones soldadas y pintura electrostática verde. Y por el parque, tocones cada 100 metros que marcan las distancias tomando la cafetería como Km 0 de los recorridos que corredores y ciclistas ya hacen."],
+      ["Conclusiones", "La cafetería deja de ser solo un destino y se vuelve punto de referencia del parque, sin recurrir a la señalización de siempre."]
     ],
     galeria: [
       ["rosedal-bicicletero.jpg", "Bicicletero: materiales, construcción y vistas."],
       ["rosedal-mapa.jpg", "Implantación de los tocones en el parque."],
       ["rosedal-uso.jpg", "Situaciones de uso."],
       ["rosedal-impacto.jpg", "Antes y después."],
-      ["rosedal-conclusion.jpg", "Conclusiones."]
+      ["rosedal-conclusion.jpg", "Conclusiones."],
+      ["cp-rosedal-10.jpg", "Diagnóstico del sistema producto-servicio."],
+      ["cp-rosedal-21.jpg", "Concepto: un recorrido claro para el usuario."]
     ]
   },
   {
@@ -154,16 +172,20 @@ window.PROYECTOS = [
     anio: "2026",
     equipo: "Manuel Chans, Teófilo Herrán y Pilar Fernández",
     tags: ["Diseño de futuros", "Sistema producto-servicio", "Movilidad"],
+    carpeta: "carpetas/carpeta-mueve.pdf",
     portada: "mueve-1.jpg",
     texto: [
-      ["Por qué", "El ejercicio pedía imaginar un futuro. El nuestro: Montevideo en 2060, con transporte cien por ciento eléctrico pero gente aislada y sedentaria. La pregunta fue si la movilidad sostenible podía ser también una excusa para moverse."],
-      ["El camino", "Pensamos un programa estatal que entrega bicicletas híbridas con sensores de potencia. Cada kilómetro suma eco-puntos que se canjean desde una app en servicios adheridos."],
-      ["Adónde llegamos", "El sistema completo: recorrido del usuario, mapa de actores y un marco regulador con requisitos de acceso, control por GPS, límite mensual de kilómetros y sanciones por mal uso, más las situaciones de uso y de no uso."]
+      ["Cómo lo abordamos", "El ejercicio pedía imaginar un futuro. El nuestro: Montevideo en 2060, con transporte cien por ciento eléctrico pero gente aislada y sedentaria. La pregunta fue si la movilidad sostenible podía ser también una excusa para moverse."],
+      ["La propuesta", "Pensamos un programa estatal que entrega bicicletas híbridas con sensores de potencia. Cada kilómetro suma eco-puntos que se canjean desde una app en servicios adheridos."],
+      ["Conclusiones", "El sistema completo: recorrido del usuario, mapa de actores y un marco regulador con requisitos de acceso, control por GPS, límite mensual de kilómetros y sanciones por mal uso, más las situaciones de uso y de no uso."]
     ],
     galeria: [
       ["mueve-2.jpg", "Qué, por qué y para qué, y la alternativa."],
       ["mueve-3.jpg", "Recorrido del usuario, actores, elementos y marco regulador."],
-      ["mueve-4.jpg", "Situaciones de uso y no uso, y conclusión."]
+      ["mueve-4.jpg", "Situaciones de uso y no uso, y conclusión."],
+      ["cp-mueve-3.jpg", "Análisis diacrónico: transporte y salud en Montevideo."],
+      ["cp-mueve-5.jpg", "Triángulo de futuros."],
+      ["cp-mueve-12.jpg", "Escenario: movilidad sostenible con menos esfuerzo físico."]
     ]
   },
   {
@@ -175,18 +197,22 @@ window.PROYECTOS = [
     anio: "2025",
     equipo: "Manuel Chans y Teófilo Herrán",
     tags: ["Producto", "Modelado 3D", "Secuencia de uso"],
+    carpeta: "carpetas/carpeta-lumina.pdf",
     portada: "lumina-portada.jpg",
     datos: [["150 × 59 × 42", "mm"], ["4 LED", "y botón con relieve"], ["1300 mAh", "batería Li-Po con carga USB-C"]],
     texto: [
-      ["Por qué", "En el trekking de noche, lo que hace tropezar está en el piso. Comparamos dos formas de iluminar: el terreno general desde arriba, con linterna de cabeza o de pecho, o el camino y sus obstáculos desde abajo, con linterna de calzado o de bastón."],
-      ["El camino", "Elegimos el bastón, porque ya lo llevás en la mano y apunta justo adonde vas a pisar. Diseñamos una carcasa de ABS que se coloca a presión y queda firme gracias a suplementos de goma en el encastre."],
-      ["Adónde llegamos", "Una linterna de 150 × 59 × 42 mm con 4 LED, botón con relieve para encontrarlo a oscuras y batería Li-Po de 1300 mAh con carga USB-C protegida por una tapa de goma. La lámina muestra toda la secuencia de uso: agarre, colocación, encendido, apagado y carga."]
+      ["Cómo lo abordamos", "En el trekking de noche, lo que hace tropezar está en el piso. Comparamos dos formas de iluminar: el terreno general desde arriba, con linterna de cabeza o de pecho, o el camino y sus obstáculos desde abajo, con linterna de calzado o de bastón."],
+      ["La propuesta", "Elegimos el bastón, porque ya lo llevás en la mano y apunta justo adonde vas a pisar. Diseñamos una carcasa de ABS que se coloca a presión y queda firme gracias a suplementos de goma en el encastre."],
+      ["Conclusiones", "Una linterna de 150 × 59 × 42 mm con 4 LED, botón con relieve para encontrarlo a oscuras y batería Li-Po de 1300 mAh con carga USB-C protegida por una tapa de goma. Responde a lo que pide la actividad y tiene identidad propia. Como mejoras quedaron reducir el tamaño y sumarle una función de señalización."]
     ],
     galeria: [
       ["lumina-uso.jpg", "En uso y fuera de uso."],
       ["lumina-secuencia.jpg", "Secuencia: agarre, colocación, encendido, apagado y carga."],
       ["lumina-vistas.jpg", "Vistas generales."],
-      ["lumina-lamina.jpg", "Lámina completa."]
+      ["lumina-lamina.jpg", "Lámina completa."],
+      ["cp-lumina-3.jpg", "Render y referencia formal."],
+      ["cp-lumina-5.jpg", "Prototipo en mano."],
+      ["cp-lumina-6.jpg", "Prototipo apoyado."]
     ]
   },
   {
@@ -198,17 +224,21 @@ window.PROYECTOS = [
     anio: "2024",
     equipo: "Manuel Chans, Teófilo Herrán y Lautaro Méndez",
     tags: ["Mobiliario", "Madera maciza", "Producción artesanal"],
+    carpeta: "carpetas/carpeta-apalache.pdf",
     portada: "apalache-portada.jpg",
     texto: [
-      ["Por qué", "Queríamos un asiento bajo para estar junto a la estufa, a la altura de los chicos y cómodo para un adulto en ratos cortos."],
-      ["El camino", "Miramos a los artesanos amish y su forma de trabajar la madera maciza. El taburete tiene nueve piezas de roble rojo: cuatro patas curvadas hidratando la madera, cuatro travesaños encastrados y un asiento de unos 50 cm sacado directo del tronco."],
-      ["Adónde llegamos", "Como el asiento sale del tronco, cada taburete es único. Un tratamiento en autoclave lo prepara para aguantar el calor de una estufa a leña."]
+      ["Cómo lo abordamos", "Queríamos un asiento bajo para estar junto a la estufa, a la altura de los chicos y cómodo para un adulto en ratos cortos."],
+      ["La propuesta", "Miramos a los artesanos amish y su forma de trabajar la madera maciza. El taburete tiene nueve piezas de roble rojo: cuatro patas curvadas hidratando la madera, cuatro travesaños encastrados y un asiento de unos 50 cm sacado directo del tronco."],
+      ["Conclusiones", "Como el asiento sale del tronco, cada taburete es único, y eso genera apego con la pieza. Buscamos que transmita sencillez y la calidez del hogar. El tratamiento en autoclave, lo único no artesanal del proceso, lo prepara para aguantar el calor de una estufa a leña."]
     ],
     galeria: [
       ["apalache-maqueta.jpg", "Maqueta."],
       ["apalache-composicion.jpg", "Análisis compositivo."],
       ["apalache-tecnologia.jpg", "Descripción tecnológica."],
-      ["apalache-vistas.jpg", "Vistas."]
+      ["apalache-vistas.jpg", "Vistas."],
+      ["cp-apalache-7.jpg", "Producto final."],
+      ["cp-apalache-9.jpg", "Contexto de uso junto a la estufa."],
+      ["cp-apalache-14.jpg", "Situaciones de uso y no uso."]
     ]
   },
   {
@@ -220,18 +250,23 @@ window.PROYECTOS = [
     anio: "2024",
     equipo: "Manuel Chans, Teófilo Herrán, Lautaro Méndez y Fernando Sánchez",
     tags: ["Diseño centrado en el usuario", "Mecanismos", "Ergonomía"],
+    carpeta: "carpetas/carpeta-tijera.pdf",
     portada: "tijera-portada.jpg",
     texto: [
-      ["Por qué", "María restaura muebles en la terraza de su casa. Trabajaba con los muebles en el piso, pasaba horas en malas posturas y no tenía dónde guardar lijas, pinceles y los vidrios con los que raspa."],
-      ["El camino", "Partimos de sus gestos de trabajo. La mesa sube y baja con un mecanismo de doble tijera con corredera en acero inoxidable, y la tapa de roble gira para rotar el mueble sin levantarlo."],
-      ["Adónde llegamos", "Una mesa que se adapta a cada pieza y a la postura de quien la usa, con tres cajones de acero abajo para tener las herramientas a mano."]
+      ["Cómo lo abordamos", "María restaura muebles en la terraza de su casa. Trabajaba con los muebles en el piso, pasaba horas en malas posturas y no tenía dónde guardar lijas, pinceles y los vidrios con los que raspa."],
+      ["La propuesta", "Partimos de sus gestos de trabajo. La mesa sube y baja con un mecanismo de doble tijera con corredera en acero inoxidable, y la tapa de roble gira para rotar el mueble sin levantarlo."],
+      ["Conclusiones", "Una mesa que se adapta a cada pieza y a la postura de quien la usa, con tres cajones de acero para tener las herramientas a mano. Nos quedamos con una lección: la investigación previa con la usuaria fue lo que permitió llegar a algo que no solo nos conformó a nosotros, sino que a ella le sirve."]
     ],
     galeria: [
       ["tijera-concepto.jpg", "Concepto de producto."],
       ["tijera-mecanismo.jpg", "Mecanismo elevador, rotación de la tapa y cajones."],
       ["tijera-composicion.jpg", "Análisis compositivo."],
       ["tijera-tecnologia.jpg", "Descripción tecnológica."],
-      ["tijera-lamina.jpg", "Lámina técnica."]
+      ["tijera-lamina.jpg", "Lámina técnica."],
+      ["cp-tijera-8.jpg", "Producto final."],
+      ["cp-tijera-9.jpg", "Mecanismo de doble tijera, eje de rotación y cajones."],
+      ["cp-tijera-13.jpg", "Situaciones de uso y no uso en la terraza."],
+      ["cp-tijera-14.jpg", "Descripción tecnológica."]
     ]
   },
   {
@@ -242,6 +277,7 @@ window.PROYECTOS = [
     anio: "",
     equipo: "",
     tags: ["Juego", "Ilustración", "Diseño de cartas"],
+    carpeta: "carpetas/carpeta-epifania.pdf",
     portada: "epifania-tribu.jpg",
     texto: [
       ["", "Un juego de cartas pensado para romper con la seriedad de los juegos tradicionales, con cartas que no se parecen a nada conocido. Lo ideé y diseñé de punta a punta: las 72 cartas."]
