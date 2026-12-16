@@ -51,7 +51,6 @@ window.PROYECTOS = [
       ["enroque-variaciones.jpg", "Variaciones de color de la estructura y respaldo usado como tablero."],
       ["enroque-plano.jpg", "Plano general con vistas y cotas."],
       ["enroque-despiece.jpg", "Despiece y lista de piezas."],
-      ["cp-enroque-11.jpg", "Alternativa desarrollada: el sillón de cuerpos que se transforma en mesa."],
       ["cp-enroque-35.jpg", "Secuencia de uso: acercarse, sentarse y bajar el tablero."],
       ["cp-enroque-39.jpg", "Proxemia: distancias entre quienes usan el banco y el deck."],
       ["cp-enroque-47.jpg", "Diseño universal: equidad de uso."]
