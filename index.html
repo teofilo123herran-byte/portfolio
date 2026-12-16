@@ -6,7 +6,7 @@
 <title>Teófilo Herrán Secco · Portfolio</title>
 <meta name="claude:search" content="Portfolio web interactivo de un estudiante de Diseño Industrial, perfil Producto, pensado como una mesa de taller: una plancha de corte azul con grilla blanca donde los proyectos son objetos y hojas que se pueden arrastrar, con cinta de papel y notas escritas a mano. Las fichas se abren con texto y galería, y hay vista en lista con imagen que sigue al cursor. Incluye mobiliario, cerámica, vidrio, espacio público y diseño gráfico.">
 <meta name="description" content="Portfolio de Teófilo Herrán Secco, estudiante de Diseño Industrial (perfil Producto) en FADU, Udelar.">
-<link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="img/favicon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta name="theme-color" content="#1f4fd6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="THS"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--mat:#1f4fd6;--mat2:#173fb0;--paper:#fff;--pale:#edf2ff;--ink:#0d1b45;--soft:#56638c;--line:#d5def5}
@@ -766,6 +766,9 @@ document.getElementById('copiar').addEventListener('click', async e => {
   }), { threshold: 0.18 });
   io.observe(sec);
 })();
+
+// instalable como app (solo cuando la página está publicada en su propio sitio)
+if ('serviceWorker' in navigator && location.protocol === 'https:' && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
 </html>
