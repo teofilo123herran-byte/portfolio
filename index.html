@@ -246,6 +246,9 @@ nav div a:last-child i:last-child,#bar nav a:last-child i:last-child{display:non
 #bar nav a i:first-child{left:7px;transform:rotate(35deg)}#bar nav a i:last-child{right:7px;transform:rotate(-20deg)}
 @media(max-width:700px){#bar nav{gap:5px}#bar nav a{padding:5px 15px;font-size:12.5px}}
 .mail .btn.li{display:inline-flex;align-items:center;gap:8px}.mail .btn.li svg{width:18px;height:18px}
+.card .first{position:absolute;top:10px;right:12px;background:#ffd23f;color:#0b1640;font-weight:700;font-size:12px;padding:4px 10px;transform:rotate(3deg);box-shadow:0 2px 6px #0003}
+.firstl{color:var(--mat);font-weight:700}
+.firstn{margin:14px 0 0;padding:10px 14px;border-left:4px solid #ffd23f;background:#fff8dc;color:#3a3420;font-size:15px;line-height:1.5;max-width:560px}
 </style>
 <main>
 <section class="band" id="sobre-mi">
@@ -642,8 +645,8 @@ if (fine && !reduce) {
 const card = (p, i) => `<a class="card${white(p.id) ? ' contain' : ''}" href="#p-${esc(p.id)}">
 ${i === 0 && p.seccion === 'producto' ? `<span class="n4" aria-hidden="true"><span class="hand" style="width:180px">${N4}</span>${ARW}</span>` : ''}
 <span class="tape" aria-hidden="true"></span>
-<figure class="lift"><img class="under" src="img/${esc((p.galeria && p.galeria[0] && p.galeria[0][0]) || p.portada)}" alt="" loading="lazy"><span class="sheet"><span class="fr"><img src="img/${esc(p.portada)}" alt="${esc(p.titulo)}" loading="lazy"${pos(p.id) ? ` style="object-position:${pos(p.id)}"` : ''}>${p.anio ? `<span class="yr">${esc(p.anio)}</span>` : ''}<span class="sh"></span></span><span class="bk"><span class="bkm">${meta(p) || 'Gráfico'}</span><b>${esc(p.titulo)}</b>${p.datos ? p.datos.slice(0,2).map(d => `<span class="bkd"><strong>${esc(d[0])}</strong> ${esc(d[1])}</span>`).join('') : `<span class="bkd">${esc(p.bajada)}</span>`}${p.equipo ? `<span class="bke">${esc(p.equipo)}</span>` : ''}<span class="bkt">${(p.tags||[]).map(x => `<i>${esc(x)}</i>`).join('')}</span><em>Ver proyecto →</em></span></span></figure>
-<div class="cb"><div class="meta">${esc(p.curso || 'Gráfico')}</div><h3>${esc(p.titulo)}</h3><p>${esc(p.bajada)}</p></div></a>`;
+<figure class="lift"><img class="under" src="img/${esc((p.galeria && p.galeria[0] && p.galeria[0][0]) || p.portada)}" alt="" loading="lazy"><span class="sheet"><span class="fr"><img src="img/${esc(p.portada)}" alt="${esc(p.titulo)}" loading="lazy"${pos(p.id) ? ` style="object-position:${pos(p.id)}"` : ''}>${p.anio ? `<span class="yr">${esc(p.anio)}</span>` : ''}${p.primeros ? '<span class="first">Primeros proyectos</span>' : ''}<span class="sh"></span></span><span class="bk"><span class="bkm">${meta(p) || 'Gráfico'}</span><b>${esc(p.titulo)}</b>${p.datos ? p.datos.slice(0,2).map(d => `<span class="bkd"><strong>${esc(d[0])}</strong> ${esc(d[1])}</span>`).join('') : `<span class="bkd">${esc(p.bajada)}</span>`}${p.equipo ? `<span class="bke">${esc(p.equipo)}</span>` : ''}<span class="bkt">${(p.tags||[]).map(x => `<i>${esc(x)}</i>`).join('')}</span><em>Ver proyecto →</em></span></span></figure>
+<div class="cb"><div class="meta">${esc(p.curso || 'Gráfico')}${p.primeros ? ' · <span class="firstl">primeros proyectos</span>' : ''}</div><h3>${esc(p.titulo)}</h3><p>${esc(p.bajada)}</p></div></a>`;
 const row = p => `<a href="#p-${esc(p.id)}" data-img="img/${esc(p.portada)}"><img src="img/${esc(p.portada)}" alt="" loading="lazy"><h3>${esc(p.titulo)}</h3><span>${meta(p)}</span></a>`;
 const prodList = P.filter(p => p.seccion === 'producto');
 document.getElementById('g-producto').innerHTML = prodList.map(card).join('');
@@ -679,7 +682,7 @@ const open = id => {
   bar.textContent = p.titulo;
   body.innerHTML = `<div class="dhead"><div>
 <div class="meta">${meta(p) || 'Gráfico'}</div><h2 id="d-t">${esc(p.titulo)}</h2>
-<p class="lead">${esc(p.bajada)}</p>
+<p class="lead">${esc(p.bajada)}</p>${p.primeros ? `<p class="firstn"><b>Primeros proyectos.</b> Es de Diseño II, de mis primeros años de carrera: lo dejo para mostrar de dónde arranqué.</p>` : ''}
 <ul class="tags">${(p.tags || []).map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
 <figure${white(p.id) ? ' class="contain"' : ''}><span class="tape"></span><img src="img/${esc(p.portada)}" alt="${esc(p.titulo)}"></figure></div>
 ${p.datos ? `<div class="nums">${p.datos.map(d => `<div class="num"><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div>`).join('')}</div>` : '<div style="height:40px"></div>'}

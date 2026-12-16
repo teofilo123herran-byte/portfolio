@@ -240,6 +240,7 @@ window.PROYECTOS = [
   },
   {
     id: "taburete-apalache",
+    primeros: true,
     seccion: "producto",
     titulo: "Taburete Apalache",
     bajada: "Taburete bajo de roble rojo, con el asiento sacado directamente del tronco, para estar junto a la estufa.",
@@ -266,6 +267,7 @@ window.PROYECTOS = [
   },
   {
     id: "mesa-tijera",
+    primeros: true,
     seccion: "producto",
     titulo: "Mesa Tijera",
     bajada: "Mesa de trabajo regulable y giratoria, diseñada para una restauradora de muebles.",
