@@ -123,7 +123,7 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .note1 .arw{width:58px;flex:none;margin-bottom:22px}
 @media(max-width:820px){nav div a{padding:6px 20px;font-size:13px}nav div{gap:6px;justify-content:flex-end}.diag{display:none}.hgrid{grid-template-columns:1fr}.play{height:520px}.note1 .nt{width:220px}.note1 .arw{transform:rotate(60deg)}}
 </style>
-<div id="bar" class="mat" aria-hidden="true"><div class="wrap"><a href="#inicio" class="bn" tabindex="-1"><img src="img/logo-blanco.png" alt="">Teófilo Herrán Secco</a><nav aria-label="Secciones"><a href="#sobre-mi" tabindex="-1">Sobre mí</a><a href="#producto" tabindex="-1">Producto</a><a href="#ia" tabindex="-1">Con IA</a><a href="#grafico" tabindex="-1">Gráfico</a><a href="#contacto" tabindex="-1">Contacto</a></nav></div></div>
+<div id="bar" class="mat" aria-hidden="true"><div class="wrap"><a href="#inicio" class="bn" tabindex="-1"><img src="img/logo-blanco.png" alt="">Teófilo Herrán Secco</a><nav aria-label="Secciones"><a href="#sobre-mi" tabindex="-1"><i></i>Sobre mí<i></i></a><a href="#producto" tabindex="-1"><i></i>Producto<i></i></a><a href="#ia" tabindex="-1"><i></i>Con IA<i></i></a><a href="#grafico" tabindex="-1"><i></i>Gráfico<i></i></a><a href="#contacto" tabindex="-1"><i></i>Contacto<i></i></a></nav></div></div>
 <style>
 #bar{position:fixed;left:0;right:0;top:0;z-index:50;transform:translateY(-105%);transition:transform .25s ease;box-shadow:0 6px 20px #0d1b4533}
 #bar.on{transform:none}
@@ -227,6 +227,24 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .carp b{display:block;font-size:19px;margin-bottom:3px}.carp span{opacity:.85;font-size:14.5px}
 .carp .btn{background:#fff;color:var(--mat);border:none;font-weight:700}
 .carp .btn:hover{background:var(--yellow,#ffd23f);color:#0b1640}
+
+/* Contacto queda sostenido con un pedazo de cinta */
+nav div a:last-child::after,#bar nav a:last-child::after{right:-12px;width:32px;height:15px;margin-top:-9px;border-radius:1px;transform:rotate(-28deg);
+ background:linear-gradient(180deg,#fff7dccc,#f1ddaacc);box-shadow:0 1px 2px #0003,inset 0 0 0 1px #d9c08a66;
+ clip-path:polygon(0 8%,8% 0,16% 10%,24% 0,32% 8%,100% 0,94% 12%,100% 26%,94% 40%,100% 55%,94% 70%,100% 85%,94% 100%,70% 92%,0 100%,6% 88%,0 74%,6% 60%,0 45%,6% 30%,0 16%)}
+nav div a:last-child i:last-child,#bar nav a:last-child i:last-child{display:none}
+.intro nav div a:last-child:not(.pegada)::after{opacity:0}
+.cintaf{position:absolute;z-index:51;width:36px;height:16px;pointer-events:none;background:linear-gradient(180deg,#fff7dc,#f1ddaa);box-shadow:0 2px 4px #0004;opacity:0}
+#bar nav{gap:8px;padding:6px 4px;overflow:visible}
+#bar nav a{position:relative;padding:6px 20px;border-radius:3px;font-weight:600;font-size:14px;color:#13235a;
+ background:linear-gradient(180deg,#f3f5f9 0%,#cfd5df 48%,#bcc4d1 52%,#e2e6ed 100%);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 0 #8f99aa,0 2px 0 #0b1a5a55,0 4px 8px #001a6640;transition:transform .2s}
+#bar nav a:nth-child(odd){transform:rotate(-1.2deg)}#bar nav a:nth-child(even){transform:rotate(1deg)}
+#bar nav a:hover{background:linear-gradient(180deg,#fff,#dfe4ec);color:#13235a;transform:translateY(-2px)}
+#bar nav a::before,#bar nav a::after{content:"";position:absolute;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#9aa3b3 70%);box-shadow:inset 0 0 0 1px #6b7486}
+#bar nav a::before{left:6px}#bar nav a::after{right:6px}
+#bar nav a i{position:absolute;top:50%;width:5px;height:1.3px;background:#4e5768;margin-top:-.65px}
+#bar nav a i:first-child{left:7px;transform:rotate(35deg)}#bar nav a i:last-child{right:7px;transform:rotate(-20deg)}
+@media(max-width:700px){#bar nav{gap:5px}#bar nav a{padding:5px 15px;font-size:12.5px}}
 </style>
 <main>
 <section class="band" id="sobre-mi">
@@ -441,7 +459,7 @@ addEventListener('resize', fitTitle);
 
 const FL = [
   {img:'c-enroque.png', id:'enroque', t:'Enroque', w:.46, x:-.02, y:.02, r:-4, d:1.2},
-  {img:'c-mesa.png', id:'mesa-sillon', t:'Mesa para sillón', w:.23, x:.44, y:-.02, r:3, d:1},
+  {img:'c-mesa.png', id:'mesa-sillon', t:'Pausa', w:.23, x:.44, y:-.02, r:3, d:1},
   {img:'f-lumina.png', id:'lumina-trek', t:'Lumina-Trek', w:.25, x:.72, y:.0, r:10, d:.7},
   {img:'c-vajilla.png', id:'vajilla', t:'Vajilla', w:.27, x:.71, y:.42, r:-5, d:1.4},
   {img:'c-recreo.png', id:'re-creo', t:'Re-creo', w:.18, x:.30, y:.46, r:-6, d:.9},
@@ -496,12 +514,6 @@ if (!reduce) {
     escuadra: { w: 150, vb: '0 0 150 90', ax: 0, ay: 0, svg: `<path d="M0 0 H146 L0 86 Z" fill="#ffd23fdd" stroke="${N}" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M18 14 H78 L18 50 Z" fill="#1f4fd6" stroke="${N}" stroke-width="2"/>
       <path d="M10 0 V6 M20 0 V9 M30 0 V6 M40 0 V9 M50 0 V6 M60 0 V9 M70 0 V6 M80 0 V9 M90 0 V6 M100 0 V9 M110 0 V6 M120 0 V9" stroke="${N}" stroke-width="1.4"/>` },
-    mano: { w: 150, vb: '0 0 170 80', ax: 168, ay: 40, rot: -30, svg: `<g transform="translate(170 0) scale(-1 1)"><path d="M2 40 L8 38 L8 42 Z" fill="#c9d1de" stroke="${N}" stroke-width="1.5"/>
-      <rect x="8" y="37" width="40" height="6" rx="1" fill="#dfe6f5" stroke="${N}" stroke-width="2"/>
-      <path d="M48 31 H100 V49 H48 a4 4 0 0 1 -4 -4 V35 a4 4 0 0 1 4 -4 Z" fill="#e8462f" stroke="${N}" stroke-width="2.4"/>
-      <path d="M128 20 H166 V62 H128 Z" fill="#1f4fd6" stroke="${N}" stroke-width="2.4"/>
-      <path d="M128 22 C112 14 92 16 78 24 C70 28 70 36 76 38 L98 34 C96 42 98 52 108 58 C116 62 126 60 128 58 Z" fill="#f2c6a0" stroke="${N}" stroke-width="2.4" stroke-linejoin="round"/>
-      <path d="M86 30 C80 34 80 42 86 46 M96 30 C90 36 90 44 96 50 M106 32 C100 38 102 48 108 54" stroke="${N}" stroke-width="2" fill="#f2c6a0"/></g>` }
   };
   SV.taladro2 = SV.taladro;
   const tools = {};
@@ -568,24 +580,18 @@ if (!reduce) {
       a.style.transformOrigin = '11px 50%';
       await a.animate([{ transform: 'rotate(-1.2deg)' }, { transform: 'rotate(40deg)' }, { transform: 'rotate(24deg)' }, { transform: 'rotate(33deg)' }, { transform: 'rotate(29deg)' }], { duration: 1100, easing: 'ease-out', fill: 'forwards' }).finished;
       await wait(350);
-      // entra la mano con el destornillador
-      const [px, py] = screwL(r), d = r.w - 22, P = deg => [px + d * Math.cos(deg * Math.PI / 180), py + d * Math.sin(deg * Math.PI / 180)];
-      const m = tools.mano; m._t = tf(m, P(29)[0] - 160, P(29)[1] + 140);
-      await go(m, ...P(29), 600);
-      const steps = 12, ms = 700, kf = [], km = [];
-      for (let k = 0; k <= steps; k++) { const g = 29 - (30.2 * k / steps); kf.push({ transform: `rotate(${g}deg)` }); km.push({ transform: tf(m, ...P(g)) }); }
-      a.animate(kf, { duration: ms, easing: 'ease-in-out', fill: 'forwards' }); m.animate(km, { duration: ms, easing: 'ease-in-out', fill: 'forwards' }); m._t = km[steps].transform;
-      await wait(ms + 60);
-      a.classList.remove('sin');
-      const tw = m.querySelector('svg').animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(-1)' }, { transform: 'scaleY(1)' }], { duration: 280, iterations: 3 });
-      a.querySelectorAll('i')[1].animate([{ transform: 'rotate(-900deg)' }, { transform: 'rotate(-20deg)' }], { duration: 840, easing: 'ease-out' });
-      await tw.finished; await leave(m, -160, 140);
+      // un pedazo de cinta la deja en su lugar
+      const [tx, ty] = screwR(r), ci = document.createElement('div');
+      ci.className = 'cintaf'; ci.style.left = (tx - 18) + 'px'; ci.style.top = (ty - 8) + 'px'; hero.appendChild(ci);
+      await ci.animate([{ transform: 'translate(70px,-110px) rotate(140deg) scale(1.3)', opacity: 0 }, { transform: 'translate(10px,-20px) rotate(-10deg) scale(1.1)', opacity: 1, offset: .7 }, { transform: 'rotate(-28deg)', opacity: 1 }], { duration: 650, easing: 'cubic-bezier(.3,.7,.4,1)', fill: 'forwards' }).finished;
+      a.animate([{ transform: 'rotate(29deg)' }, { transform: 'rotate(-4deg)', offset: .7 }, { transform: 'rotate(-1.2deg)' }], { duration: 450, easing: 'cubic-bezier(.3,1.2,.5,1)', fill: 'forwards' });
+      await wait(320); a.classList.remove('sin'); a.classList.add('pegada'); ci.remove(); await wait(200);
       a.getAnimations().forEach(x => x.cancel()); a.style.transformOrigin = '';
     }
   ];
   // todas las chapas se arman casi a la vez, cada una con su herramienta
   setTimeout(() => { if (!skip) links.forEach((a, k) => setTimeout(() => { if (!skip) steps[k % steps.length](a); }, k * 220)); }, 4800);
-  const end = () => { if (skip) return; skip = true; hero.classList.remove('intro'); Object.values(tools).forEach(x => x.remove()); hero.querySelectorAll('.screwf').forEach(x => x.remove());
+  const end = () => { if (skip) return; skip = true; hero.classList.remove('intro'); Object.values(tools).forEach(x => x.remove()); hero.querySelectorAll('.screwf,.cintaf').forEach(x => x.remove());
     links.forEach(a => { a.classList.remove('ok', 'sin'); a.getAnimations({ subtree: true }).forEach(x => x.cancel()); a.style.transformOrigin = ''; }); };
   setTimeout(end, 12500);
 }

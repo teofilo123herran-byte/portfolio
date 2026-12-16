@@ -60,8 +60,8 @@ window.PROYECTOS = [
   {
     id: "mesa-sillon",
     seccion: "producto",
-    titulo: "Mesa para sillón",
-    bajada: "Mesa auxiliar de madera curvada: la base pasa por debajo del sillón y la tapa queda al alcance de la mano.",
+    titulo: "Pausa",
+    bajada: "Mesa auxiliar para el sillón, de madera curvada: la base pasa por debajo del sillón y la tapa queda al alcance de la mano.",
     curso: "Laboratorio de Maderas II",
     anio: "2026",
     equipo: "Julia Soares, Lucía Derquin, Teófilo Herrán y Federico Praderi",
@@ -80,7 +80,7 @@ window.PROYECTOS = [
       ["mesa-curvado.jpg", "Proceso de curvado con kerfing."],
       ["mesa-resultado.jpg", "Resultado en el taller, antes del lijado y barnizado."],
       ["cp-mesa-4.jpg", "Armado y curvado en el taller."],
-      ["cp-mesa-6.jpg", "Lámina final de la mesa para sillón."]
+      ["cp-mesa-6.jpg", "Lámina final de Pausa."]
     ]
   },
   {
@@ -347,7 +347,7 @@ window.PROYECTOS = [
     link: "https://claude.ai/artifact/My2aH7ZATEgWyrQhoSE8Ni",
     datos: [["8", "cortes para curvar 90° un tablero de 18 mm"], ["5", "datos de entrada"], ["2", "vistas: pieza plana y curvada"]],
     texto: [
-      ["De dónde salió", "Del Laboratorio de Maderas. Para curvar la mesa para sillón tuvimos que calcular a mano cuántos cortes hacer y a qué distancia, y probar en cartón antes de cortar. Quise que la próxima pieza curva no empezara de cero."],
+      ["De dónde salió", "Del Laboratorio de Maderas. Para curvar Pausa, una mesa para sillón, tuvimos que calcular a mano cuántos cortes hacer y a qué distancia, y probar en cartón antes de cortar. Quise que la próxima pieza curva no empezara de cero."],
       ["Cómo funciona", "Cargás el espesor del material, la piel que queda sin cortar, el ancho de la sierra o la fresa CNC, el radio y el ángulo. Te dice cuántos cortes hacer, cada cuánto y a qué profundidad, dibuja la pieza plana y curvada, y avisa si la combinación no va a cerrar."],
       ["Mi parte", "Definí qué tenía que resolver, qué datos pedir y cómo mostrar el resultado para usarlo en el taller. El código lo escribió Claude a partir de esas definiciones."]
     ],
