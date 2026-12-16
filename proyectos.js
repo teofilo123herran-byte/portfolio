@@ -214,6 +214,32 @@ window.PROYECTOS = [
     ]
   },
   {
+    id: "balconeo",
+    seccion: "producto",
+    titulo: "Balconeo",
+    bajada: "Un parrillero móvil pensado para espacios chicos: hacer un asado en el balcón.",
+    curso: "Laboratorio de Metales II",
+    anio: "2025",
+    equipo: "Manuel Chans, Teófilo Herrán y Lautaro Méndez",
+    tags: ["Metal", "Soldadura", "Prototipo 1:1"],
+    carpeta: "carpetas/carpeta-balconeo.pdf",
+    portada: "balconeo-foto.jpg",
+    datos: [["130 cm", "de alto total"], ["70 × 35 cm", "de planta"], ["9", "ladrillos refractarios"]],
+    texto: [
+      ["", "La mayoría de la gente en Montevideo no tiene un fondo con parrillero, pero sí un balcón. De ahí salió Balconeo: un parrillero móvil, de planta chica, para poder hacer un asado en el espacio que la mayoría tiene."],
+      ["", "Lo construimos nosotros en el laboratorio, de punta a punta. Usamos chapa de acero de 1 mm para el leñero, la pared trasera y el piso, ángulos de acero para los marcos, ángulos galvanizados para las patas, una rejilla reciclada como parrilla y ladrillos refractarios en la base. Soldamos con MIG las piezas más finas y con electrodo las que tenían que aguantar más temperatura, cortamos y pulimos con amoladora, y lo terminamos con pintura resistente al calor."],
+      ["", "No todo salió como estaba planeado: parte de la soldadura la hicimos con electrodo porque todavía no teníamos la MIG, y un contratiempo en el leñero lo resolvimos con remaches. Ahí estuvo buena parte del aprendizaje. Quedamos conformes con el resultado y muy contentos con el camino que recorrimos para llegar."]
+    ],
+    galeria: [
+      ["balconeo-foto.jpg", "Balconeo terminado, en el patio de la facultad."],
+      ["balconeo-poster.jpg", "Materiales, herramientas y proceso."],
+      ["balconeo-tec1.jpg", "Portada de las láminas técnicas."],
+      ["balconeo-tec2.jpg", "Vistas y cotas generales."],
+      ["balconeo-tec3.jpg", "Perspectivas."],
+      ["balconeo-tec4.jpg", "Explotada y tabla de componentes."]
+    ]
+  },
+  {
     id: "taburete-apalache",
     seccion: "producto",
     titulo: "Taburete Apalache",
