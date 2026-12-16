@@ -514,6 +514,10 @@ if (!reduce) {
     escuadra: { w: 150, vb: '0 0 150 90', ax: 0, ay: 0, svg: `<path d="M0 0 H146 L0 86 Z" fill="#ffd23fdd" stroke="${N}" stroke-width="2.2" stroke-linejoin="round"/>
       <path d="M18 14 H78 L18 50 Z" fill="#1f4fd6" stroke="${N}" stroke-width="2"/>
       <path d="M10 0 V6 M20 0 V9 M30 0 V6 M40 0 V9 M50 0 V6 M60 0 V9 M70 0 V6 M80 0 V9 M90 0 V6 M100 0 V9 M110 0 V6 M120 0 V9" stroke="${N}" stroke-width="1.4"/>` },
+    manoc: { w: 132, vb: '0 0 150 80', ax: 16, ay: 40, svg: `<g class="cin"><path d="M2 32 L5 30 L8 33 L11 30 L14 33 L30 31 L32 34 L30 37 L32 40 L30 44 L32 47 L30 50 L14 49 L11 52 L8 49 L5 52 L2 50 L4 46 L2 42 L4 38 L2 35 Z" fill="#f6e7b8" stroke="#c9ae6a" stroke-width="1.2"/></g>
+      <path d="M118 14 H150 V66 H118 Z" fill="#1f4fd6" stroke="${N}" stroke-width="2.4"/>
+      <path d="M118 18 C100 12 84 14 70 20 L40 26 C32 28 30 36 38 38 L62 36 C56 40 54 46 58 50 L40 52 C32 54 32 62 40 62 L70 60 C88 66 106 64 118 60 Z" fill="#f2c6a0" stroke="${N}" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M62 36 L74 34 M58 50 L72 50 M86 22 C80 30 80 40 86 46" stroke="${N}" stroke-width="2" fill="none"/>` }
   };
   SV.taladro2 = SV.taladro;
   const tools = {};
@@ -580,12 +584,17 @@ if (!reduce) {
       a.style.transformOrigin = '11px 50%';
       await a.animate([{ transform: 'rotate(-1.2deg)' }, { transform: 'rotate(40deg)' }, { transform: 'rotate(24deg)' }, { transform: 'rotate(33deg)' }, { transform: 'rotate(29deg)' }], { duration: 1100, easing: 'ease-out', fill: 'forwards' }).finished;
       await wait(350);
-      // un pedazo de cinta la deja en su lugar
-      const [tx, ty] = screwR(r), ci = document.createElement('div');
-      ci.className = 'cintaf'; ci.style.left = (tx - 18) + 'px'; ci.style.top = (ty - 8) + 'px'; hero.appendChild(ci);
-      await ci.animate([{ transform: 'translate(70px,-110px) rotate(140deg) scale(1.3)', opacity: 0 }, { transform: 'translate(10px,-20px) rotate(-10deg) scale(1.1)', opacity: 1, offset: .7 }, { transform: 'rotate(-28deg)', opacity: 1 }], { duration: 650, easing: 'cubic-bezier(.3,.7,.4,1)', fill: 'forwards' }).finished;
-      a.animate([{ transform: 'rotate(29deg)' }, { transform: 'rotate(-4deg)', offset: .7 }, { transform: 'rotate(-1.2deg)' }], { duration: 450, easing: 'cubic-bezier(.3,1.2,.5,1)', fill: 'forwards' });
-      await wait(320); a.classList.remove('sin'); a.classList.add('pegada'); ci.remove(); await wait(200);
+      // una mano entra por la derecha y la sostiene con un pedazo de cinta
+      const [px, py] = screwL(r), d = r.w - 22, P = g => [px + d * Math.cos(g * Math.PI / 180), py + d * Math.sin(g * Math.PI / 180)];
+      const m = tools.manoc; m._t = tf(m, P(29)[0] + 240, P(29)[1] + 10);
+      await go(m, ...P(29), 650);
+      const n = 12, ms = 650, kf = [], km = [];
+      for (let k = 0; k <= n; k++) { const g = 29 - (30.2 * k / n); kf.push({ transform: `rotate(${g}deg)` }); km.push({ transform: tf(m, ...P(g)) }); }
+      a.animate(kf, { duration: ms, easing: 'ease-in-out', fill: 'forwards' }); m.animate(km, { duration: ms, easing: 'ease-in-out', fill: 'forwards' }); m._t = km[n].transform;
+      await wait(ms + 40);
+      await m.animate([{ transform: m._t }, { transform: m._t + ' scale(.94)' }, { transform: m._t }], { duration: 260 }).finished;
+      a.classList.remove('sin'); a.classList.add('pegada'); m.querySelector('.cin').style.opacity = 0;
+      await wait(120); await leave(m, 240, 10);
       a.getAnimations().forEach(x => x.cancel()); a.style.transformOrigin = '';
     }
   ];
