@@ -25,7 +25,6 @@ window.PROYECTOS = [
       ["recreo-recorrido.jpg", "El recorrido: un espacio a la vez, y se vuelve a empezar."],
       ["recreo-libreta-tapa.jpg", "Tapa de la libreta A5."],
       ["recreo-libreta-camino.jpg", "El camino de siete pasos."],
-      ["recreo-libreta-paso1.jpg", "Paso 1: preguntas para escuchar a los chicos."],
       ["recreo-entregables.jpg", "Lo que se entrega a la escuela."],
       ["cp-recreo-6.jpg", "La propuesta."]
     ]
@@ -267,6 +266,34 @@ window.PROYECTOS = [
       ["cp-tijera-9.jpg", "Mecanismo de doble tijera, eje de rotación y cajones."],
       ["cp-tijera-13.jpg", "Situaciones de uso y no uso en la terraza."],
       ["cp-tijera-14.jpg", "Descripción tecnológica."]
+    ]
+  },
+  {
+    id: "espatula",
+    seccion: "producto",
+    titulo: "Espátula con pared de empuje",
+    bajada: "Una espátula que lleva la porción de torta hasta el plato sin que se desarme y sin tocarla con la mano.",
+    curso: "Unidad de Proyecto II",
+    anio: "2024",
+    equipo: "Teófilo Herrán. Relevamiento y análisis de la receta con Manuel Chans.",
+    tags: ["Utensilio de cocina", "Mecanismo", "Acero inoxidable y nogal"],
+    carpeta: "carpetas/carpeta-espatula.pdf",
+    portada: "espatula-final.jpg",
+    datos: [["26 cm", "de largo total"], ["7,5 cm", "de ancho de la base"], ["3", "materiales: acero inoxidable, nogal y latón"]],
+    texto: [
+      ["Cómo lo abordamos", "El punto de partida fue una receta de familia: la torta de manzana de la abuela «Titi», de origen inglés, que pasa de generación en generación en mi familia. Analizamos su historia y la de las tartas frutales, y relevamos sus problemas. El que elegí está a la hora de servir: María, que es quien la cocina, quiere que cada porción llegue entera y prolija al plato, y al sacarla de la asadera se desarma."],
+      ["La propuesta", "Exploré tres caminos: un cortador modular de ocho piezas unidas con imanes, una espátula con contenedor y una espátula con pared de empuje. Elegí la última. Es una base triangular de acero inoxidable con un mango de nogal que guarda adentro una vara corrediza: con el dedo se mueve un pasador y una pequeña pared empuja la porción hasta el plato, sin tocarla."],
+      ["Conclusiones", "La alternativa es práctica, simple de usar y responde al problema. Después de las correcciones achiqué la base, que al ser grande movía las porciones de al lado, y redondeé las terminaciones para que la limpieza sea segura y el agarre más ergonómico. La chapa se fija al mango con tarugos de latón, y la pared y el pasador van soldados a la vara."]
+    ],
+    galeria: [
+      ["espatula-torta.jpg", "La torta de manzana de la abuela «Titi», punto de partida del proyecto."],
+      ["espatula-sincronico.jpg", "Análisis sincrónico: tartas frutales de distintos países."],
+      ["espatula-problematicas.jpg", "Problemáticas de la torta."],
+      ["espatula-alt2.jpg", "Alternativa: cortador modular de ocho piezas unidas con imanes."],
+      ["espatula-alt3.jpg", "Alternativa: espátula con contenedor."],
+      ["espatula-alt1.jpg", "Alternativa: espátula con pared de empuje, en maqueta."],
+      ["espatula-final.jpg", "Alternativa elegida: piezas, medidas y materiales."],
+      ["espatula-materiales.jpg", "Despiece, materiales y procesos."]
     ]
   },
   {

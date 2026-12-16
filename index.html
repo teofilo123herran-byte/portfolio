@@ -110,7 +110,7 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .intro .logo .dr{opacity:1;clip-path:inset(0 100% 0 0);animation:dibuja 1.1s cubic-bezier(.5,0,.3,1) forwards 3.4s,fuera .6s ease forwards 5s}
 .intro .logo .im{opacity:0;animation:aparece .7s ease forwards 4.5s}
 #bar .bn{display:flex;align-items:center;gap:10px}#bar .bn img{height:32px;width:auto;flex:none}.logo img{flex:none}
-.intro .note1 path{stroke-dasharray:1;stroke-dashoffset:1;animation:traza 1.3s ease forwards 9.4s}
+.intro .note1 path{stroke-dasharray:1;stroke-dashoffset:1;animation:traza 1.3s ease forwards 6.6s}
 @keyframes traza{to{stroke-dashoffset:0}}
 @keyframes letra{to{clip-path:inset(-10% 0 -10% 0)}}
 @keyframes relleno{to{color:#fff;-webkit-text-stroke-color:transparent}}
@@ -360,7 +360,8 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 @keyframes pop{from{opacity:0;transform:translateY(16px)}}
 body.lock{overflow:hidden}
 .dtop{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(4vw,16px)}
-.dtop b{font-family:Syne,sans-serif;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dtop b{font-family:Syne,sans-serif;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:auto}
+.dlogo{display:block;flex:none;line-height:0;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}.dlogo img{height:34px;width:auto}.dlogo:hover{transform:rotate(-4deg) scale(1.08)}
 .dtop .btn{background:#fff;color:var(--mat);border-color:#fff}
 .dhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .dhead h2{font-size:clamp(38px,5.6vw,66px);margin:10px 0 14px;color:var(--mat)}
@@ -394,7 +395,7 @@ body.lock{overflow:hidden}
 @media(max-width:760px){.dhead{grid-template-columns:1fr}.dhead figure{order:-1}}
 </style>
 <div id="det" role="dialog" aria-modal="true" aria-labelledby="d-t">
-<div class="dtop mat"><b id="d-bar"></b><button class="btn" id="cerrar" type="button">Cerrar ✕</button></div>
+<div class="dtop mat"><a href="#inicio" class="dlogo" aria-label="Ir al inicio"><img src="img/logo-blanco.png" alt=""></a><b id="d-bar"></b><button class="btn" id="cerrar" type="button">Cerrar ✕</button></div>
 <article class="band"><div class="wrap" id="d-body"></div></article>
 </div>
 
@@ -408,7 +409,7 @@ P.sort((a, b) => ORDEN.indexOf(a.seccion) - ORDEN.indexOf(b.seccion));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const meta = p => [p.curso, p.anio].filter(Boolean).map(esc).join(' · ');
 const white = id => ['enroque','lumina-trek','epifania','montevideo-mueve','cpc-stats'].includes(id);
-const pos = id => ({'re-creo':'left center'})[id] || '';
+const pos = id => ({'re-creo':'left center','espatula':'center 24%'})[id] || '';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const store = {get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
@@ -502,6 +503,7 @@ if (!reduce) {
       <path d="M128 22 C112 14 92 16 78 24 C70 28 70 36 76 38 L98 34 C96 42 98 52 108 58 C116 62 126 60 128 58 Z" fill="#f2c6a0" stroke="${N}" stroke-width="2.4" stroke-linejoin="round"/>
       <path d="M86 30 C80 34 80 42 86 46 M96 30 C90 36 90 44 96 50 M106 32 C100 38 102 48 108 54" stroke="${N}" stroke-width="2" fill="#f2c6a0"/></g>` }
   };
+  SV.taladro2 = SV.taladro;
   const tools = {};
   for (const [k, d] of Object.entries(SV)) {
     const el = document.createElement('div');
@@ -556,7 +558,7 @@ if (!reduce) {
       await wait(200); await leave(t, -140, 40);
     },
     async a => { // se sale un tornillo, la chapa cuelga y una mano la arregla
-      show(a); await wait(250); let r = R(a); const t = tools.taladro;
+      show(a); await wait(250); let r = R(a); const t = tools.taladro2;
       await go(t, ...screwL(r), 380); spin(a, 2, 380); await wait(380); await leave(t, 0, -70);
       // salta el tornillo derecho
       const [qx, qy] = screwR(r), sc = document.createElement('div'); sc.className = 'screwf';
@@ -581,15 +583,11 @@ if (!reduce) {
       a.getAnimations().forEach(x => x.cancel()); a.style.transformOrigin = '';
     }
   ];
-  (async () => {
-    await wait(7000);
-    for (let k = 0; k < links.length && !skip; k++) await steps[k % steps.length](links[k]);
-  })();
+  // todas las chapas se arman casi a la vez, cada una con su herramienta
+  setTimeout(() => { if (!skip) links.forEach((a, k) => setTimeout(() => { if (!skip) steps[k % steps.length](a); }, k * 220)); }, 4800);
   const end = () => { if (skip) return; skip = true; hero.classList.remove('intro'); Object.values(tools).forEach(x => x.remove()); hero.querySelectorAll('.screwf').forEach(x => x.remove());
-    links.forEach(a => { a.classList.remove('ok', 'sin'); a.getAnimations({ subtree: true }).forEach(x => x.cancel()); a.style.transformOrigin = ''; });
-    ['wheel', 'keydown', 'touchmove'].forEach(e => removeEventListener(e, end)); };
-  setTimeout(end, 19500);
-  ['wheel', 'keydown', 'touchmove'].forEach(e => addEventListener(e, end, { passive: true }));
+    links.forEach(a => { a.classList.remove('ok', 'sin'); a.getAnimations({ subtree: true }).forEach(x => x.cancel()); a.style.transformOrigin = ''; }); };
+  setTimeout(end, 12500);
 }
 play.insertAdjacentHTML('beforeend', FL.map((f, i) => `<a class="fl cut" href="#p-${f.id}" style="left:${f.x*100}%;top:${f.y*100}%;width:${f.w*100}%;--r:${f.r}deg;--d:${f.d};z-index:${i+1}" aria-label="${esc(f.t)}" draggable="false"><div class="px"><div class="in" style="--dl:${(4 + i * .3).toFixed(2)}s"><svg class="sk" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="${rough()}"/></svg><img class="dr" src="img/s-${f.img.slice(2)}" alt=""><img class="im" src="img/${f.img}" alt=""></div></div><span class="lb">${esc(f.t)}</span></a>`).join(''));
 let top = 20;
