@@ -427,7 +427,7 @@ P.sort((a, b) => ORDEN.indexOf(a.seccion) - ORDEN.indexOf(b.seccion));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const meta = p => [p.curso, p.anio].filter(Boolean).map(esc).join(' · ');
 const white = id => ['enroque','lumina-trek','epifania','montevideo-mueve','cpc-stats'].includes(id);
-const pos = id => ({'re-creo':'left center','espatula':'center 24%'})[id] || '';
+const pos = id => ({'re-creo':'left center'})[id] || '';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const store = {get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};

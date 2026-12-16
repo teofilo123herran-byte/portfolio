@@ -268,34 +268,6 @@ window.PROYECTOS = [
     ]
   },
   {
-    id: "espatula",
-    seccion: "producto",
-    titulo: "Espátula con pared de empuje",
-    bajada: "Una espátula que lleva la porción de torta hasta el plato sin que se desarme y sin tocarla con la mano.",
-    curso: "Unidad de Proyecto II",
-    anio: "2024",
-    equipo: "Teófilo Herrán. Relevamiento y análisis de la receta con Manuel Chans.",
-    tags: ["Utensilio de cocina", "Mecanismo", "Acero inoxidable y nogal"],
-    carpeta: "carpetas/carpeta-espatula.pdf",
-    portada: "espatula-final.jpg",
-    datos: [["26 cm", "de largo total"], ["7,5 cm", "de ancho de la base"], ["3", "materiales: acero inoxidable, nogal y latón"]],
-    texto: [
-      ["", "El curso partía de una receta familiar y elegimos la torta de manzana de la abuela «Titi», de origen inglés, que pasa de generación en generación en mi familia. Analizamos su historia y la de las tartas frutales, y el problema apareció a la hora de servir: María, que es quien la cocina, quiere que cada porción llegue entera y prolija al plato."],
-      ["", "Exploré tres caminos (un cortador modular con imanes, una espátula con contenedor y una con pared de empuje) y elegí el último: una base de acero inoxidable con un mango de nogal que guarda una vara corrediza. Con el dedo movés un pasador y una pequeña pared empuja la porción al plato, sin tocarla."],
-      ["", "Las correcciones me enseñaron a mirar el uso real: achiqué la base, que al ser grande movía las porciones de al lado, y redondeé las terminaciones para que la limpieza fuera segura y el agarre más cómodo."]
-    ],
-    galeria: [
-      ["espatula-torta.jpg", "La torta de manzana de la abuela «Titi», punto de partida del proyecto."],
-      ["espatula-sincronico.jpg", "Análisis sincrónico: tartas frutales de distintos países."],
-      ["espatula-problematicas.jpg", "Problemáticas de la torta."],
-      ["espatula-alt2.jpg", "Alternativa: cortador modular de ocho piezas unidas con imanes."],
-      ["espatula-alt3.jpg", "Alternativa: espátula con contenedor."],
-      ["espatula-alt1.jpg", "Alternativa: espátula con pared de empuje, en maqueta."],
-      ["espatula-final.jpg", "Alternativa elegida: piezas, medidas y materiales."],
-      ["espatula-materiales.jpg", "Despiece, materiales y procesos."]
-    ]
-  },
-  {
     id: "epifania",
     seccion: "grafico",
     titulo: "Epifanía",
