@@ -3,6 +3,7 @@
 window.PROYECTOS = [
   {
     id: "re-creo",
+    hover: "pizarron",
     seccion: "producto",
     titulo: "Re-creo",
     bajada: "Un plan para que una escuela pública recupere sus patios de recreo con su propia comunidad, un espacio a la vez.",
@@ -31,6 +32,7 @@ window.PROYECTOS = [
   },
   {
     id: "enroque",
+    hover: "enroque",
     seccion: "producto",
     titulo: "Enroque",
     bajada: "Banco para exterior cuyo respaldo central baja y se convierte en un tablero de ajedrez para dos.",
@@ -58,6 +60,8 @@ window.PROYECTOS = [
   },
   {
     id: "mesa-sillon",
+    hoverVideo: "mesa-hover.mp4",
+    hoverPoster: "mesa-hover-inicio.jpg",
     seccion: "producto",
     titulo: "Pausa",
     bajada: "Mesa auxiliar para el sillón, de madera curvada: la base pasa por debajo del sillón y la tapa queda al alcance de la mano.",
@@ -84,6 +88,7 @@ window.PROYECTOS = [
   },
   {
     id: "vajilla",
+    hover: "vajilla",
     seccion: "producto",
     titulo: "Vajilla para la cantina FADU",
     bajada: "Vaso y platos de cerámica colada que se apilan y encajan entre sí, con una forma que sale de la arquitectura de la FADU.",
@@ -111,6 +116,8 @@ window.PROYECTOS = [
   },
   {
     id: "vidrio-cuchara",
+    hoverVideo: "vidrio-hover.mp4",
+    hoverPoster: "vidrio-hover-inicio.jpg",
     seccion: "producto",
     titulo: "Bandejas para Cuchara Food Design",
     bajada: "Bandejas de vidrio fusionado, hechas con botellas molidas, para que un estudio de diseño gastronómico sirva en sus eventos.",
@@ -136,6 +143,8 @@ window.PROYECTOS = [
   },
   {
     id: "sistema-rosedal",
+    hoverVideo: "rosedal-hover.mp4",
+    hoverPoster: "rosedal-hover-inicio.jpg",
     seccion: "producto",
     titulo: "Sistema Rosedal",
     bajada: "Un bicicletero y una red de hitos de distancia que convierten a una cafetería del Parque Prado en punto de referencia.",
@@ -163,6 +172,8 @@ window.PROYECTOS = [
   },
   {
     id: "montevideo-mueve",
+    hoverVideo: "mueve-hover.mp4",
+    hoverPoster: "mueve-hover-inicio.jpg",
     seccion: "producto",
     titulo: "Montevideo Mueve",
     bajada: "Ejercicio de diseño de futuros: un programa público de bicicletas que convierte kilómetros en beneficios.",
@@ -187,6 +198,8 @@ window.PROYECTOS = [
   },
   {
     id: "lumina-trek",
+    hoverVideo: "lumina-hover.mp4",
+    hoverPoster: "lumina-hover-inicio.jpg",
     seccion: "producto",
     titulo: "Lumina-Trek",
     bajada: "Linterna que se encastra en el bastón para iluminar el camino en el trekking nocturno.",
@@ -214,6 +227,9 @@ window.PROYECTOS = [
   },
   {
     id: "balconeo",
+    hoverVideo: "balconeo-hover.mp4",
+    hoverPoster: "balconeo-hover-inicio.jpg",
+    hoverRest: "balconeo-foto.jpg",
     seccion: "producto",
     titulo: "Balconeo",
     bajada: "Un parrillero móvil pensado para espacios chicos: hacer un asado en el balcón.",
@@ -240,6 +256,7 @@ window.PROYECTOS = [
   },
   {
     id: "taburete-apalache",
+    hover: "estufa",
     primeros: true,
     seccion: "producto",
     titulo: "Taburete Apalache",
@@ -249,7 +266,7 @@ window.PROYECTOS = [
     equipo: "Manuel Chans, Teófilo Herrán y Lautaro Méndez",
     tags: ["Mobiliario", "Madera maciza", "Producción artesanal"],
     carpeta: "carpetas/carpeta-apalache.pdf",
-    portada: "apalache-portada.jpg",
+    portada: "apalache-portada-una.jpg",
     texto: [
       ["", "Queríamos un asiento bajo para estar junto a la estufa, a la altura de los chicos y cómodo para un adulto en ratos cortos. La referencia fueron los artesanos amish y su forma de trabajar la madera maciza."],
       ["", "El desafío fue diseñar desde lo artesanal. El taburete tiene nueve piezas de roble rojo: patas curvadas hidratando la madera, travesaños encastrados y un asiento sacado directo del tronco, así que no hay dos iguales. Un tratamiento en autoclave lo prepara para aguantar el calor de la estufa."],
@@ -267,6 +284,7 @@ window.PROYECTOS = [
   },
   {
     id: "mesa-tijera",
+    hover: "tijera",
     primeros: true,
     seccion: "producto",
     titulo: "Mesa Tijera",
