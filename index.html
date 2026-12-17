@@ -778,7 +778,9 @@ document.getElementById('g-grafico').innerHTML = P.filter(p => p.seccion === 'gr
     if (reduce) return;
     if (fine) { c.addEventListener('pointerenter', go); c.addEventListener('pointerleave', off); c.addEventListener('focus', go); c.addEventListener('blur', off); }
     else if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) { go(); io.unobserve(c); } }), { threshold: [.6] });
+      // En celular, las que tapan la foto del producto vuelven al reposo después de mostrarse
+      const hold = ({ vajilla: 4200, estufa: 4000, tijera: 4200 })[k];
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .6) { go(); if (hold) setTimeout(off, hold); io.unobserve(c); } }), { threshold: [.6] });
       io.observe(c);
     }
   });
