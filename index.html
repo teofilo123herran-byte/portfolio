@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teófilo Herrán Secco · Portfolio</title>
-<meta name="claude:search" content="Portfolio web interactivo de un estudiante de Diseño Industrial, perfil Producto, pensado como una mesa de taller: una plancha de corte azul con grilla blanca donde los proyectos son objetos y hojas que se pueden arrastrar, con cinta de papel y notas escritas a mano. Las fichas se abren con texto y galería, y hay vista en lista con imagen que sigue al cursor. Incluye mobiliario, cerámica, vidrio, espacio público y diseño gráfico.">
+<meta name="claude:search" content="Portfolio web interactivo de un estudiante de Diseño Industrial, perfil Producto, pensado como una mesa de taller: una plancha de corte azul con grilla blanca donde los proyectos son objetos y hojas que se pueden arrastrar, con cinta de papel y notas escritas a mano. Las fichas se abren con texto y galería, y hay vista en lista con imagen que sigue al cursor. Incluye mobiliario, cerámica, vidrio, espacio público y apps hechas con IA.">
 <meta name="description" content="Portfolio de Teófilo Herrán Secco, estudiante de Diseño Industrial (perfil Producto) en FADU, Udelar.">
 <link rel="icon" href="img/favicon.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta name="theme-color" content="#1f4fd6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="THS"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -123,7 +123,7 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 .note1 .arw{width:58px;flex:none;margin-bottom:22px}
 @media(max-width:820px){nav div a{padding:6px 20px;font-size:13px}nav div{gap:6px;justify-content:flex-end}.diag{display:none}.hgrid{grid-template-columns:1fr}.play{height:520px}.note1 .nt{width:220px}.note1 .arw{transform:rotate(60deg)}}
 </style>
-<div id="bar" class="mat" aria-hidden="true"><div class="wrap"><a href="#inicio" class="bn" tabindex="-1"><img src="img/logo-blanco.png" alt="">Teófilo Herrán Secco</a><nav aria-label="Secciones"><a href="#sobre-mi" tabindex="-1"><i></i>Sobre mí<i></i></a><a href="#producto" tabindex="-1"><i></i>Producto<i></i></a><a href="#ia" tabindex="-1"><i></i>Con IA<i></i></a><a href="#grafico" tabindex="-1"><i></i>Gráfico<i></i></a><a href="#contacto" tabindex="-1"><i></i>Contacto<i></i></a></nav></div></div>
+<div id="bar" class="mat" aria-hidden="true"><div class="wrap"><a href="#inicio" class="bn" tabindex="-1"><img src="img/logo-blanco.png" alt="">Teófilo Herrán Secco</a><nav aria-label="Secciones"><a href="#sobre-mi" tabindex="-1"><i></i>Sobre mí<i></i></a><a href="#producto" tabindex="-1"><i></i>Producto<i></i></a><a href="#ia" tabindex="-1"><i></i>Con IA<i></i></a><a href="#contacto" tabindex="-1"><i></i>Contacto<i></i></a></nav></div></div>
 <style>
 #bar{position:fixed;left:0;right:0;top:0;z-index:50;transform:translateY(-105%);transition:transform .25s ease;box-shadow:0 6px 20px #0d1b4533}
 #bar.on{transform:none}
@@ -138,7 +138,7 @@ nav div a.recta,nav div a.recta:hover{transform:none}
 <div class="ruler" aria-hidden="true"></div>
 <div class="diag" aria-hidden="true"></div><svg class="sklines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-2 63 L102 62.4"/><path pathLength="1" d="M3.6 -2 L3.9 102"/><path pathLength="1" d="M44 -2 L44.4 102"/><path pathLength="1" d="M-2 21 L102 21.6"/></svg>
 <div class="wrap">
-<nav aria-label="Principal"><a href="#inicio" class="logo" aria-label="THS, inicio"><img class="dr" src="img/logo-dibujo.png" alt=""><img class="im" src="img/logo-blanco.png" alt="THS"></a><div style="margin-left:auto"><a href="#sobre-mi"><i></i>Sobre mí<i></i></a><a href="#producto"><i></i>Producto<i></i></a><a href="#ia"><i></i>Con IA<i></i></a><a href="#grafico"><i></i>Gráfico<i></i></a><a href="#contacto"><i></i>Contacto<i></i></a></div></nav>
+<nav aria-label="Principal"><a href="#inicio" class="logo" aria-label="THS, inicio"><img class="dr" src="img/logo-dibujo.png" alt=""><img class="im" src="img/logo-blanco.png" alt="THS"></a><div style="margin-left:auto"><a href="#sobre-mi"><i></i>Sobre mí<i></i></a><a href="#producto"><i></i>Producto<i></i></a><a href="#ia"><i></i>Con IA<i></i></a><a href="#contacto"><i></i>Contacto<i></i></a></div></nav>
 <div class="hgrid">
 <div>
 <h1 aria-label="Teófilo Herrán Secco" id="nombre">Teófilo Herrán Secco</h1>
@@ -410,7 +410,7 @@ nav div a:last-child i:last-child,#bar nav a:last-child i:last-child{display:non
 </div>
 </section>
 
-<section class="band work" id="grafico" style="padding-top:0">
+<section class="band work" id="grafico" style="padding-top:0" hidden>
 <div class="wrap">
 <div class="shead"><div><h2>Gráfico</h2><p>Identidad, piezas editoriales y un juego de cartas.</p></div></div>
 <div class="grid" id="g-grafico"></div>
@@ -495,7 +495,8 @@ body.lock{overflow:hidden}
 <script src="proyectos.js?v=20261218"></script>
 <script>
 {
-const P = window.PROYECTOS || [];
+// Sección Gráfico escondida (18/12/2026): sacar el filtro y el hidden de la sección para volver a mostrarla
+const P = (window.PROYECTOS || []).filter(p => p.seccion !== 'grafico');
 const ORDEN = ['producto', 'ia', 'grafico'];
 P.sort((a, b) => ORDEN.indexOf(a.seccion) - ORDEN.indexOf(b.seccion));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
