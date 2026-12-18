@@ -294,6 +294,8 @@ window.PROYECTOS = [
   // ---------- Con IA ----------
   {
     id: "calculadora-kerf",
+    hoverVideo: "ia-kerf-hover.mp4",
+    hoverPoster: "ia-kerf-hover-inicio.jpg",
     seccion: "ia",
     titulo: "Calculadora de kerf",
     bajada: "Herramienta web que calcula los cortes para curvar madera, MDF o terciado con kerfing, y dibuja la pieza.",
@@ -314,6 +316,8 @@ window.PROYECTOS = [
   },
   {
     id: "cpc-stats",
+    hoverVideo: "ia-cpc-hover.mp4",
+    hoverPoster: "ia-cpc-hover-inicio.jpg",
     seccion: "ia",
     titulo: "CPC Rugby · Stats",
     bajada: "La app del Carrasco Polo Club para armar la lista del partido y cargar las estadísticas en vivo, entre varios celulares a la vez.",
@@ -343,6 +347,8 @@ window.PROYECTOS = [
 
   {
     id: "mis-finanzas",
+    hoverVideo: "ia-finanzas-hover.mp4",
+    hoverPoster: "ia-finanzas-hover-inicio.jpg",
     seccion: "ia",
     titulo: "Mis Finanzas",
     bajada: "App de finanzas personales en pesos y dólares, pensada para cómo se maneja la plata en Uruguay.",
@@ -364,6 +370,8 @@ window.PROYECTOS = [
   },
   {
     id: "pizarra-sgi",
+    hoverVideo: "ia-sgi-hover.mp4",
+    hoverPoster: "ia-sgi-hover-inicio.jpg",
     seccion: "ia",
     titulo: "Pizarra SGI",
     bajada: "Tablero de tareas para el equipo del Sistema de Gestión Integrado de la empresa donde trabajo.",
@@ -383,6 +391,8 @@ window.PROYECTOS = [
   },
   {
     id: "taller-agentes",
+    hoverVideo: "ia-agentes-hover.mp4",
+    hoverPoster: "ia-agentes-hover-inicio.jpg",
     seccion: "ia",
     titulo: "La oficina de los agentes",
     bajada: "Un equipo de doce agentes de IA, cada uno especialista en algo, que se reparten y encadenan el trabajo.",
