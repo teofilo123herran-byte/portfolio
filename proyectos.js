@@ -255,64 +255,6 @@ window.PROYECTOS = [
     ]
   },
   {
-    id: "taburete-apalache",
-    hover: "estufa",
-    primeros: true,
-    seccion: "producto",
-    titulo: "Taburete Apalache",
-    bajada: "Taburete bajo de roble rojo, con el asiento sacado directamente del tronco, para estar junto a la estufa.",
-    curso: "Diseño II · bloque 2",
-    anio: "2024",
-    equipo: "Manuel Chans, Teófilo Herrán y Lautaro Méndez",
-    tags: ["Mobiliario", "Madera maciza", "Producción artesanal"],
-    carpeta: "carpetas/carpeta-apalache.pdf",
-    portada: "apalache-portada-una.jpg",
-    texto: [
-      ["", "Queríamos un asiento bajo para estar junto a la estufa, a la altura de los chicos y cómodo para un adulto en ratos cortos. La referencia fueron los artesanos amish y su forma de trabajar la madera maciza."],
-      ["", "El desafío fue diseñar desde lo artesanal. El taburete tiene nueve piezas de roble rojo: patas curvadas hidratando la madera, travesaños encastrados y un asiento sacado directo del tronco, así que no hay dos iguales. Un tratamiento en autoclave lo prepara para aguantar el calor de la estufa."],
-      ["", "Buscábamos que transmitiera sencillez y la calidez del hogar, y que cada persona sintiera suya una pieza única."]
-    ],
-    galeria: [
-      ["apalache-maqueta.jpg", "Maqueta."],
-      ["apalache-composicion.jpg", "Análisis compositivo."],
-      ["apalache-tecnologia.jpg", "Descripción tecnológica."],
-      ["apalache-vistas.jpg", "Vistas."],
-      ["cp-apalache-7.jpg", "Producto final."],
-      ["cp-apalache-9.jpg", "Contexto de uso junto a la estufa."],
-      ["cp-apalache-14.jpg", "Situaciones de uso y no uso."]
-    ]
-  },
-  {
-    id: "mesa-tijera",
-    hover: "tijera",
-    primeros: true,
-    seccion: "producto",
-    titulo: "Mesa Tijera",
-    bajada: "Mesa de trabajo regulable y giratoria, diseñada para una restauradora de muebles.",
-    curso: "Diseño II · bloque 3",
-    anio: "2024",
-    equipo: "Manuel Chans, Teófilo Herrán, Lautaro Méndez y Fernando Sánchez",
-    tags: ["Diseño centrado en el usuario", "Mecanismos", "Ergonomía"],
-    carpeta: "carpetas/carpeta-tijera.pdf",
-    portada: "tijera-portada.jpg",
-    texto: [
-      ["", "Diseñamos para una persona concreta. María restaura muebles en la terraza de su casa, trabajaba con los muebles en el piso, pasaba horas en malas posturas y no tenía dónde guardar lijas, pinceles y los vidrios con los que raspa."],
-      ["", "El desafío fue resolver todo eso en un solo objeto. Llegamos a una mesa que sube y baja con un mecanismo de doble tijera en acero inoxidable, con una tapa de roble que gira para rotar el mueble sin levantarlo, y cajones abajo para tener las herramientas a mano."],
-      ["", "Lo que más valoramos fue la investigación previa con la usuaria: gracias a eso llegamos a algo que no solo nos conformó a nosotros, sino que a ella le sirve."]
-    ],
-    galeria: [
-      ["tijera-concepto.jpg", "Concepto de producto."],
-      ["tijera-mecanismo.jpg", "Mecanismo elevador, rotación de la tapa y cajones."],
-      ["tijera-composicion.jpg", "Análisis compositivo."],
-      ["tijera-tecnologia.jpg", "Descripción tecnológica."],
-      ["tijera-lamina.jpg", "Lámina técnica."],
-      ["cp-tijera-8.jpg", "Producto final."],
-      ["cp-tijera-9.jpg", "Mecanismo de doble tijera, eje de rotación y cajones."],
-      ["cp-tijera-13.jpg", "Situaciones de uso y no uso en la terraza."],
-      ["cp-tijera-14.jpg", "Descripción tecnológica."]
-    ]
-  },
-  {
     id: "epifania",
     seccion: "grafico",
     titulo: "Epifanía",
